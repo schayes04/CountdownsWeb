@@ -32,6 +32,8 @@ try {
       assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), `${canonicalBase}/when-is/${holiday.slug}/`);
       assert.ok((await page.title()).includes(String(state.year)));
       if (holiday.slug === 'christmas') {
+        // The script keeps the search-led server title when the date it shows matches the HTML.
+        assert.ok((await page.title()).includes('Days Left'));
         assert.equal(await page.locator('[data-eve-days]').innerText(), String(state.days - 1));
         assert.equal(await page.locator('[data-sundays-left]').innerText(), '10');
       }

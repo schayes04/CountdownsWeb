@@ -10,6 +10,8 @@ const fmt = toolFormatters(config.locale);
 const data = document.getElementById('holiday-data');
 const holiday = data ? JSON.parse(data.textContent) : null;
 const countrySelect = document.getElementById('holiday-country');
+// The server-rendered title and description are search-led; only replace them when the visitor sees a different date.
+const builtDate = document.querySelector('[data-holiday-date]')?.dateTime;
 const storageKey = 'countdowns.holidayCountry';
 let country = '';
 let manual = false;
@@ -135,9 +137,11 @@ function renderHoliday(today) {
   document.getElementById('holiday-date-rows').replaceChildren(...rows);
   const title=`${interpolate(copy.holiday_title,{holiday:name,year:yearText})} ${copy.title_suffix} | ${config.appName}`;
   const description=interpolate(copy.holiday_description,{holiday:name,date:dateText});
-  document.title=title;
-  for(const selector of ['meta[property="og:title"]','meta[name="twitter:title"]']) document.querySelector(selector)?.setAttribute('content',title);
-  for(const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]']) document.querySelector(selector)?.setAttribute('content',description);
+  if(state.date!==builtDate){
+    document.title=title;
+    for(const selector of ['meta[property="og:title"]','meta[name="twitter:title"]']) document.querySelector(selector)?.setAttribute('content',title);
+    for(const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]']) document.querySelector(selector)?.setAttribute('content',description);
+  }
 }
 function renderHub(today) {
   const grid=document.getElementById('holiday-card-grid');
