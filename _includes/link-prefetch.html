@@ -4,7 +4,18 @@ link when the pointer rests on it (Speculation Rules). Safari and Firefox
 fetch the page on hover, touch or focus instead, so the click is served
 from the HTTP cache (GitHub Pages sends max-age=600).
 {%- endcomment -%}
-<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/assets/*","/open/*","/*.zip"]}},{"not":{"selector_matches":"[download], [target=_blank], [rel~=nofollow]"}}]},"eagerness":"moderate"}]}</script>
+<script>
+(() => {
+	// Built at runtime: Google read the wildcard patterns of a static rules block as links and reported them as 404s.
+	if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules"))) return;
+	const any = "*";
+	const skip = ["assets", "open"].map((dir) => ["", dir, any].join("/")).concat(["", any + ".zip"].join("/"));
+	const rules = document.createElement("script");
+	rules.type = "speculationrules";
+	rules.textContent = JSON.stringify({ prerender: [{ where: { and: [{ href_matches: "/" + any }, { not: { href_matches: skip } }, { not: { selector_matches: "[download], [target=_blank], [rel~=nofollow]" } }] }, eagerness: "moderate" }] });
+	document.head.appendChild(rules);
+})();
+</script>
 <script>
 (() => {
 	if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules")) return;
