@@ -301,7 +301,7 @@
 	grid-template-columns: minmax(0, 0.92fr) minmax(420px, 1.08fr);
 	align-items: center;
 	gap: 58px;
-	padding: 76px 0 58px;
+	padding: 44px 0;
 }
 
 .hero__content {
@@ -458,13 +458,15 @@
 }
 
 .hero__visual {
+	container-type: inline-size;
 	position: relative;
-	align-self: stretch;
-	min-height: 610px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	align-self: center;
 	z-index: 2;
 	isolation: isolate;
 	pointer-events: none;
-	transform: translate3d(0, 0, 0);
 }
 
 // Match the approved 440px sample frame. Percentage screen margins keep the
@@ -532,27 +534,57 @@
 		linear-gradient(#515459, #515459) top / 100% 46.667% no-repeat;
 }
 
+// Three-phone fan: the widget phone stands in front, straight on, with the app
+// list and Lock Screen behind it at 80%, angled out from their bottom edges.
+// --hero-phone-height is the front frame's height. It keeps the fan above the
+// fold (header + grid padding = 160px) and inside the column. Flex order
+// mirrors on its own in RTL; the tilts are flipped below. Keep
+// screenshot-sizes.html in sync.
 .hero__phone {
-	position: absolute;
-	width: calc(var(--screenshot-height) * 0.4727);
+	--hero-phone-height: min(660px, calc(100vh - 170px));
+	position: relative;
+	flex: none;
 	backface-visibility: hidden;
 	-webkit-backface-visibility: hidden;
 }
 
+@supports (width: 1cqi) {
+	.hero__phone {
+		--hero-phone-height: min(660px, calc(100vh - 170px), 82cqi);
+	}
+}
+
 .hero__phone--primary {
-	right: -16px;
-	bottom: -42px;
-	--screenshot-height: min(720px, 68vh);
+	width: calc(var(--hero-phone-height) * 0.4727);
 	z-index: 2;
+	box-shadow: inset 0 0 0 2px #202124, 0 34px 60px -22px rgba(58, 42, 18, 0.42), 0 10px 24px rgba(58, 42, 18, 0.10);
+}
+
+.hero__phone--secondary,
+.hero__phone--tertiary {
+	width: calc(var(--hero-phone-height) * 0.37816);
+	margin-top: calc(var(--hero-phone-height) * 0.1);
+	z-index: 1;
+	box-shadow: inset 0 0 0 2px #202124, 0 22px 44px -18px rgba(58, 42, 18, 0.30);
+	transform-origin: bottom center;
 }
 
 .hero__phone--secondary {
-	right: min(42%, 350px);
-	bottom: 16px;
-	--screenshot-height: min(570px, 54vh);
-	opacity: 0.98;
-	transform: translate3d(0, 0, 0) rotate(-5deg);
-	z-index: 1;
+	margin-inline-end: calc(var(--hero-phone-height) * -0.15883);
+	transform: rotate(-6deg);
+}
+
+.hero__phone--tertiary {
+	margin-inline-start: calc(var(--hero-phone-height) * -0.15883);
+	transform: rotate(6deg);
+}
+
+[dir="rtl"] .hero__phone--secondary {
+	transform: rotate(6deg);
+}
+
+[dir="rtl"] .hero__phone--tertiary {
+	transform: rotate(-6deg);
 }
 
 .intro-band {
@@ -1575,20 +1607,6 @@
 		gap: 34px;
 	}
 
-	.hero__visual {
-		min-height: 540px;
-	}
-
-	.hero__phone--primary {
-		right: -42px;
-		--screenshot-height: min(620px, 64vh);
-	}
-
-	.hero__phone--secondary {
-		right: min(44%, 300px);
-		--screenshot-height: min(500px, 50vh);
-	}
-
 	.hero h1 {
 		--hero-title-max-size: 78px;
 	}
@@ -1654,22 +1672,17 @@
 	}
 
 	.hero__visual {
-		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		align-items: start;
-		gap: 24px;
-		justify-self: center;
-		width: min(100%, 520px);
-		min-height: 0;
-		padding: 0 6px 32px;
+		padding: 8px 0 40px;
 	}
 
 	.hero__phone {
-		position: relative;
-		inset: auto;
-		width: 100%;
-		transform: none;
-		opacity: 1;
+		--hero-phone-height: min(480px, calc((100vw - 32px) * 0.95));
+	}
+
+	@supports (width: 1cqi) {
+		.hero__phone {
+			--hero-phone-height: min(480px, 95cqi);
+		}
 	}
 
 	.intro-band__inner {
