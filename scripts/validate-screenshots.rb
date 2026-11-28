@@ -22,7 +22,7 @@ class ScreenshotValidator
     'lock-screen-countdown-widget' => 'lock-screen-widgets',
     'mac-countdown-widget' => 'home-screen-widgets'
   ).freeze
-  HOME_SCENES = %w[colors home-screen-custom-widgets lock-screen-widgets home-screen-widgets editing settings widget-editor normal-display].freeze
+  HOME_SCENES = %w[colors home-screen-custom-widgets lock-screen-widgets lock-screen-widgets home-screen-widgets editing settings widget-editor normal-display].freeze
   REGIONAL_UPDATES = {
     'en-CA' => %w[editing settings event-countdown-app home-screen-custom-widgets widget-editor],
     'en-GB' => %w[wedding-countdown-app anniversary-countdown-app theme-park-trip-countdown-app holiday-countdown-app editing settings event-countdown-app normal-display compact-display colors home-screen-widgets vacation-countdown-app lock-screen-widgets christmas-countdown-app
@@ -286,10 +286,10 @@ class ScreenshotValidator
     check(:routes, sources.size == 1 && source['type'] == 'image/webp' && source['srcset'] == expected_srcset,
           "#{route}: expected localized WebP srcset #{expected_srcset}")
     check(:routes, source && !source['sizes'].to_s.empty?, "#{route}: missing responsive sizes")
-    decorative = home && index.zero?
+    decorative = home && [0, 2].include?(index)
     eager = !home || index == 1
     if decorative
-      check(:routes, image['alt'] == '' && frame['aria-hidden'] == 'true', "#{route}: secondary hero must be decorative with empty alt")
+      check(:routes, image['alt'] == '' && frame['aria-hidden'] == 'true', "#{route}: back hero phones must be decorative with empty alt")
     else
       alt = localized_alt(code, expected_scene)
       check(:alts, image['alt'].is_a?(String) && !image['alt'].strip.empty? && image['alt'] == alt,
@@ -298,8 +298,8 @@ class ScreenshotValidator
     end
     check(:routes, image['loading'] == (eager ? 'eager' : 'lazy'), "#{route}: #{expected_scene} has incorrect loading priority")
     check(:routes, image['fetchpriority'] == 'high', "#{route}: hero must have fetchpriority=high") if eager
-    if home && index < 2
-      modifier = index.zero? ? 'hero__phone--secondary' : 'hero__phone--primary'
+    if home && index < 3
+      modifier = %w[hero__phone--secondary hero__phone--primary hero__phone--tertiary][index]
       check(:routes, frame['class'].to_s.split.include?(modifier), "#{route}: #{modifier} must be on the frame")
       check(:routes, !image['class'].to_s.include?('hero__phone'), "#{route}: hero layout classes must not be on img")
     end
