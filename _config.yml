@@ -75,7 +75,7 @@ features                                  :
 sass:
   style: :compressed # You might prefer to minify using :compressed
 
-# _headers sets cache lifetimes on Cloudflare Pages; Jekyll skips underscore files unless listed here.
+# _headers sets Cloudflare's response headers; Jekyll skips underscore files unless listed here.
 include:
   - _headers
 
@@ -90,6 +90,11 @@ exclude:
   - .sass-cache
   - tools
   - scripts
+  - cloudflare
+  - wrangler.jsonc
+  - .wrangler
+  - node_modules
+  - vendor
 
 collections:
   guide_pages:

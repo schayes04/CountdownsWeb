@@ -1,6 +1,7 @@
 .bundle
 .sass-cache
 _site
+.wrangler
 Gemfile.lock
 
 # Mac files

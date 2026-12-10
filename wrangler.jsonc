@@ -1,0 +1,26 @@
+// Cloudflare Workers config for countdowns-app.com, set up like recurrence-app.com and
+// progresstracker-app.com. Workers Builds runs `bash scripts/cloudflare-build.sh`, which
+// builds the Jekyll site into _site/, then `npx wrangler deploy` for main.
+// _headers sets response headers and cache lifetimes.
+{
+  "name": "countdowns-web",
+  "compatibility_date": "2026-12-10",
+  // Only runs the daily rebuild below. Pages and files are served before it's reached.
+  "main": "cloudflare/worker.js",
+  "assets": {
+    "directory": "./_site",
+    "binding": "ASSETS",
+    // /support redirects to /support/, and /policies serves policies.html.
+    "html_handling": "auto-trailing-slash",
+    // Unknown paths get _site/404.html with a 404 status.
+    "not_found_handling": "404-page"
+  },
+  // Rebuild every day at 06:17 UTC so the holiday pages' day counts and dates stay current.
+  // The worker POSTs to the DEPLOY_HOOK_URL secret, a Workers Builds deploy hook for main.
+  "triggers": {
+    "crons": ["17 6 * * *"]
+  },
+  // workers.dev URLs, used to check a deploy before and after the custom domain moves.
+  "workers_dev": true,
+  "preview_urls": true
+}

@@ -1,7 +1,17 @@
-# Response headers for Cloudflare Pages. GitHub Pages ignores this file.
-# Keep the rules from overlapping: when two rules set the same header,
-# Cloudflare joins the values with a comma, which breaks Cache-Control.
-# HTML pages get no rule, so browsers always check for a fresh copy.
+# Response headers on Cloudflare (https://developers.cloudflare.com/workers/static-assets/headers/).
+# GitHub Pages ignores this file. Don't let two rules set the same header: Cloudflare
+# joins the values with a comma, which breaks Cache-Control. HTML pages get no
+# Cache-Control rule, so browsers always check for a fresh copy.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Keep the workers.dev copies (production and previews) out of search.
+https://:name.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
 
 # Images are replaced in place when the app ships new screenshots, so browsers
 # keep them for a day, then for up to a week reuse them while refreshing in the background.

@@ -40,35 +40,6 @@ jobs:
           destination: ./_site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
-      # Cloudflare Pages runs alongside GitHub Pages until countdowns-app.com moves over.
-      # It turns on once the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets exist,
-      # and creates the Pages project on its first run.
-      - name: Check for Cloudflare credentials
-        id: cloudflare
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "enabled=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Cloudflare secrets not set; skipping the Cloudflare Pages deploy."
-          fi
-      - name: Deploy to Cloudflare Pages
-        if: steps.cloudflare.outputs.enabled == 'true'
-        # Until the cutover, a Cloudflare problem must not block the GitHub Pages deploy.
-        continue-on-error: true
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          WRANGLER: npx --yes wrangler@4.173.1
-          WRANGLER_SEND_METRICS: "false"
-          PROJECT: countdowns-app
-        run: |
-          if ! $WRANGLER pages project list | grep -qw "$PROJECT"; then
-            $WRANGLER pages project create "$PROJECT" --production-branch=main
-          fi
-          $WRANGLER pages deploy _site --project-name="$PROJECT" --branch=main --commit-hash="$GITHUB_SHA" --commit-dirty=true
 
   # Deployment job
   deploy:
