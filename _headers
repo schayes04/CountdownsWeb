@@ -1,5 +1,5 @@
 # Response headers on Cloudflare (https://developers.cloudflare.com/workers/static-assets/headers/).
-# GitHub Pages ignores this file. Don't let two rules set the same header: Cloudflare
+# Don't let two rules set the same header: Cloudflare
 # joins the values with a comma, which breaks Cache-Control. HTML pages get no
 # Cache-Control rule, so browsers always check for a fresh copy.
 /*
@@ -29,7 +29,7 @@ https://:name.:subdomain.workers.dev/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 # Scripts and styles aren't fingerprinted and must match the HTML that loads them,
-# so they keep the 10-minute lifetime GitHub Pages used.
+# so they keep the 10-minute lifetime the site had on GitHub Pages.
 /assets/:file
   Cache-Control: public, max-age=600
 /main.css

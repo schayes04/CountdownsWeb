@@ -9,9 +9,8 @@ noindex: true
 localized: false
 ---
 {%- comment -%}
-Served with a 404 status for any URL that doesn't exist. Cloudflare Pages needs
-this file: without a top-level 404.html it treats the site as a single-page app
-and answers every unknown URL with the home page and a 200 status.
+Served with a 404 status for any URL that doesn't exist
+(not_found_handling: "404-page" in wrangler.jsonc).
 {%- endcomment -%}
 <section class="resource-hero">
 	<div class="site-container resource-hero__inner">

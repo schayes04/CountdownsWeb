@@ -99,6 +99,26 @@ If you have feedback regarding bugs or improvements, open an issue, @ me on Twit
 
 I'd love to see the sites you create using this little tool.
 
+## Hosting
+
+countdowns-app.com runs on Cloudflare Workers as static assets, set up the same way
+as recurrence-app.com and progresstracker-app.com. The `countdowns-web` Worker is
+connected to this repository with Workers Builds:
+
+- Every push runs `bash scripts/cloudflare-build.sh` (the date and translation
+  checks, then the Jekyll build into `_site/`). `main` deploys with
+  `npx wrangler deploy`; other branches get a preview URL on workers.dev.
+- `wrangler.jsonc` serves `_site/` with trailing-slash URLs and `404.html` for
+  unknown paths, and lists both custom domains, whose DNS records Cloudflare manages.
+  The `www` to root redirect is a zone Redirect Rule.
+- `_headers` sets security headers, cache lifetimes, and `noindex` on workers.dev.
+- The holiday pages are built with that day's counts, so `cloudflare/worker.js`
+  runs on a daily 06:17 UTC cron and calls a Workers Builds deploy hook stored in
+  the Worker secret `DEPLOY_HOOK_URL`.
+
+To check a build locally the way Cloudflare serves it, build into `_site/` and
+run `npx wrangler dev`.
+
 ## Holiday date and countdown experiment
 
 `/when-is/` links to eight holiday pages: Christmas, Halloween, New Year,
@@ -140,13 +160,11 @@ JavaScript, the page keeps its clearly labeled default observance.
 `_data/holidays.json` contains the content, scope, and date rules.
 `assets/holiday-dates.mjs` implements the rules and date-only arithmetic.
 `scripts/generate-holiday-dates.mjs` generates `_data/holiday_dates.json` for
-2020–2120, so GitHub Pages needs no custom Jekyll plugin. Regenerate that file
+2020–2120, so the build needs no custom Jekyll plugin. Regenerate that file
 after changing rules or adding a holiday. Layout and metadata use the next
 occurrence at build time; the browser refreshes them using the visitor’s local
-date, including midnight and return-to-tab updates. The existing GitHub Pages
-workflow now rebuilds daily at 06:17 UTC to refresh crawlable dates and years.
-After publication, verify scheduled runs remain enabled; GitHub can disable
-scheduled workflows in inactive public repositories. Without JavaScript, the
+date, including midnight and return-to-tab updates. A Cloudflare cron rebuilds
+the site daily at 06:17 UTC to refresh crawlable dates and years (see Hosting). Without JavaScript, the
 page still provides the date and table from the latest build, without a stale
 numeric countdown. The holiday remains “Today” for its entire local date.
 
@@ -355,7 +373,7 @@ Original screenshots and capture provenance remain unchanged. The website serves
 as the fallback. `_data/responsive_images.json` records the encoder version,
 quality, source hashes, output dimensions, sizes, and hashes for all 601 unique captures
 and four app icon sizes. Generated assets are checked into the repository;
-GitHub Pages needs no image processing dependency.
+The build needs no image processing dependency.
 
 To regenerate after replacing a capture or changing `app_icon`, use Ruby, `cwebp`
 from libwebp (the initial generation used 1.6.0), `pngquant` (`brew install pngquant`),
