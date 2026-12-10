@@ -1,0 +1,32 @@
+---
+layout: default
+locale: en
+permalink: /404.html
+title: Page not found
+meta_title: Page not found | Countdowns
+description: This page doesn't exist. Head to the Countdowns home page to find countdowns, widgets and date calculators.
+noindex: true
+localized: false
+---
+{%- comment -%}
+Served with a 404 status for any URL that doesn't exist. Cloudflare Pages needs
+this file: without a top-level 404.html it treats the site as a single-page app
+and answers every unknown URL with the home page and a 200 status.
+{%- endcomment -%}
+<section class="resource-hero">
+	<div class="site-container resource-hero__inner">
+		<h1>Page not found</h1>
+		<p>This page doesn't exist or has moved.</p>
+		<p><a id="not-found-home" href="{{ '/' | relative_url }}" target="_self">Go to the Countdowns home page</a></p>
+	</div>
+</section>
+<script>
+	(function () {
+		// Point the home link at the visitor's language when the missing URL was under one, e.g. /ja/...
+		var folders = [{% for locale in site.data.locales %}{% if locale.folder and locale.folder != "" %}{{ locale.folder | jsonify }}{% unless forloop.last %},{% endunless %}{% endif %}{% endfor %}];
+		var first = window.location.pathname.split("/")[1];
+		if (folders.indexOf(first) !== -1) {
+			document.getElementById("not-found-home").href = "/" + first + "/";
+		}
+	})();
+</script>
