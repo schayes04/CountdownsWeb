@@ -16,7 +16,8 @@
     "not_found_handling": "404-page"
   },
   // Rebuild every day at 06:17 UTC so the holiday pages' day counts and dates stay current.
-  // The worker POSTs to the DEPLOY_HOOK_URL secret, a Workers Builds deploy hook for main.
+  // The worker POSTs to DEPLOY_HOOK_URL, a Workers Builds deploy hook for main. It must be a
+  // runtime secret (Settings › Variables and secrets): the Builds variables aren't visible here.
   "triggers": {
     "crons": ["17 6 * * *"]
   },
@@ -26,6 +27,11 @@
     { "pattern": "countdowns-app.com", "custom_domain": true },
     { "pattern": "www.countdowns-app.com", "custom_domain": true }
   ],
+  // Keeps the worker's logs, so a failed daily rebuild shows up under Observability. Pages and
+  // files don't run the worker, so these are almost all cron runs.
+  "observability": {
+    "enabled": true
+  },
   // workers.dev URLs, for checking a deploy. _headers marks them noindex.
   "workers_dev": true,
   "preview_urls": true

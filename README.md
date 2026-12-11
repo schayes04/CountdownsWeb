@@ -114,7 +114,9 @@ connected to this repository with Workers Builds:
 - `_headers` sets security headers, cache lifetimes, and `noindex` on workers.dev.
 - The holiday pages are built with that day's counts, so `cloudflare/worker.js`
   runs on a daily 06:17 UTC cron and calls a Workers Builds deploy hook stored in
-  the Worker secret `DEPLOY_HOOK_URL`.
+  the Worker's runtime secret `DEPLOY_HOOK_URL` (Settings › Variables and secrets,
+  not the Builds variables, which the cron can't read). The Worker's logs are on, so
+  a failed run shows up under Observability.
 
 To check a build locally the way Cloudflare serves it, build into `_site/` and
 run `npx wrangler dev`.
