@@ -7,7 +7,7 @@ title: Hilfe-Center
 meta_title: "Countdowns Hilfe-Center | Hilfe zu iCloud, Widgets und Apple Watch"
 description: "Erhalte Hilfe zur iCloud- und Apple-Watch-Synchronisierung von Countdowns, zu Widgets, Familienfreigabe, unterstützten Betriebssystemversionen, Rückerstattungen und mehr."
 intro: "Finde Antworten auf häufige Fragen zu Countdowns und folge den Schritten zur Fehlerbehebung für deine Apple-Geräte."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: iCloud-Synchronisierung
@@ -85,15 +85,34 @@ Installiere die neueste Version von Countdowns und aktualisiere sowohl iOS als a
 - [Hintergrundbild deines iPhone ändern]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Widgets auf dem Mac hinzufügen und anpassen]({% include apple-support-url.html key="mac_widgets" %})
 
-Wenn Countdowns nicht in der Widget-Galerie erscheint, starte dein Gerät neu und stelle sicher, dass du die App mindestens einmal geöffnet hast.
+### Wenn Countdowns-Widgets fehlen
 
-Wenn ein Widget nicht aktualisiert wird, versuche Folgendes:
+Wenn Countdowns nicht in der Widget-Galerie erscheint oder deine Countdowns-Widgets verschwunden sind, versuche Folgendes:
 
-### 1. Starte dein Gerät neu
+#### 1. Öffne die App
+
+Stelle sicher, dass du Countdowns seit der Installation mindestens einmal geöffnet hast.
+
+#### 2. Stelle sicher, dass Countdowns nicht gesperrt ist
+
+Auf dem iPhone und iPad kannst du einzelne Apps sperren, sodass sie zum Öffnen Face ID benötigen. Für eine gesperrte App sind keine Widgets verfügbar. So entsperrst du Countdowns:
+
+- Lege den Finger auf das Countdowns-Symbol auf deinem Home-Bildschirm und halte ihn gedrückt.
+- Wenn im Menü **Face ID nicht anfordern** angezeigt wird, tippe darauf und bestätige.
+
+Dadurch wird nur Countdowns entsperrt. Face ID funktioniert weiterhin für dein Gerät und für alle anderen Apps, die du gesperrt hast. Auf einem Gerät mit Touch ID heißt die Option **Touch ID nicht anfordern**. Wenn du Countdowns außerdem ausgeblendet hast, findest du die App im Ordner **Ausgeblendet** unten in der App-Mediathek.
+
+#### 3. Starte dein Gerät neu
 
 Ein Neustart deines Geräts behebt vorübergehende Widget-Probleme in der Regel.
 
-### 2. Aktualisiere deine Software
+### Wenn ein Widget nicht aktualisiert wird
+
+#### 1. Starte dein Gerät neu
+
+Ein Neustart deines Geräts behebt vorübergehende Widget-Probleme in der Regel.
+
+#### 2. Aktualisiere deine Software
 
 Installiere die neueste Version von Countdowns und aktualisiere iOS, iPadOS oder macOS auf die neueste für dein Gerät verfügbare Version.
 

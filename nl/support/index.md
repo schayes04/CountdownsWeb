@@ -24,7 +24,7 @@ sections:
     title: Terugbetalingen
   - id: contact
     title: Contact
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## iCloud-synchronisatie
@@ -85,15 +85,34 @@ Installeer de nieuwste versie van Aftellingen en werk zowel iOS als watchOS bij 
 - [Je iPhone-achtergrond wijzigen]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Widgets toevoegen en aanpassen op Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Als de app Aftellingen niet in de widgetgalerie staat, start je apparaat dan opnieuw op en zorg dat je de app minstens één keer hebt geopend.
+### Als widgets van Aftellingen ontbreken
 
-Als een widget niet wordt bijgewerkt, probeer dan het volgende:
+Als de app Aftellingen niet in de widgetgalerie staat, of als je widgets van Aftellingen zijn verdwenen, probeer dan het volgende:
 
-### 1. Start je apparaat opnieuw op
+#### 1. Open de app
+
+Zorg dat je Aftellingen sinds de installatie minstens één keer hebt geopend.
+
+#### 2. Controleer of Aftellingen niet is vergrendeld
+
+Op de iPhone en iPad kun je een afzonderlijke app vergrendelen zodat Face ID nodig is om de app te openen. Voor een vergrendelde app zijn geen widgets beschikbaar. Zo ontgrendel je Aftellingen:
+
+- Houd je vinger op het symbool van Aftellingen op je beginscherm.
+- Als het menu **Vereis Face ID niet** toont, tik je erop en bevestig je.
+
+Hiermee wordt alleen Aftellingen ontgrendeld. Face ID blijft werken voor je apparaat en voor andere apps die je hebt vergrendeld. Op een apparaat met Touch ID heet de optie **Vereis Touch ID niet**. Als je Aftellingen ook hebt verborgen, vind je de app in de map **Verborgen** onder in de appbibliotheek.
+
+#### 3. Start je apparaat opnieuw op
 
 Door je apparaat opnieuw op te starten, worden tijdelijke widgetproblemen meestal opgelost.
 
-### 2. Werk je software bij
+### Als een widget niet wordt bijgewerkt
+
+#### 1. Start je apparaat opnieuw op
+
+Door je apparaat opnieuw op te starten, worden tijdelijke widgetproblemen meestal opgelost.
+
+#### 2. Werk je software bij
 
 Installeer de nieuwste versie van Aftellingen en werk iOS, iPadOS of macOS bij naar de nieuwste versie die voor je apparaat beschikbaar is.
 

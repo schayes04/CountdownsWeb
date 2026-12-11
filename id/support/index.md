@@ -2,7 +2,7 @@
 layout: resource-page
 locale: id
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/id/support/"
 title: Pusat Bantuan
 meta_title: Hitung Mundur | Pusat Bantuan
@@ -88,15 +88,34 @@ Instal Hitung Mundur terbaru dan perbarui iOS serta watchOS ke versi terbaru yan
 - [Mengubah wallpaper iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Menambahkan dan menyesuaikan widget di Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Jika Hitung Mundur tidak muncul di galeri widget, mulai ulang perangkat dan pastikan aplikasi sudah dibuka setidaknya sekali.
+### Jika widget Hitung Mundur hilang
 
-Jika widget tidak diperbarui, coba langkah berikut:
+Jika Hitung Mundur tidak muncul di galeri widget, atau widget Hitung Mundur Anda menghilang, coba langkah berikut:
 
-### 1. Mulai ulang perangkat
+#### 1. Buka aplikasi
+
+Pastikan Anda sudah membuka Hitung Mundur setidaknya sekali sejak menginstalnya.
+
+#### 2. Pastikan Hitung Mundur tidak terkunci
+
+Di iPhone dan iPad, Anda dapat mengunci aplikasi tertentu agar memerlukan Face ID untuk dibuka. Widget tidak tersedia untuk aplikasi yang terkunci. Untuk membuka kunci Hitung Mundur:
+
+- Sentuh dan tahan ikon Hitung Mundur di Layar Utama.
+- Jika menu menampilkan **Jangan Perlukan Face ID**, ketuk pilihan tersebut dan konfirmasikan.
+
+Langkah ini hanya membuka kunci Hitung Mundur. Face ID tetap berfungsi untuk perangkat Anda dan aplikasi lain yang Anda kunci. Di perangkat dengan Touch ID, pilihannya adalah **Jangan Perlukan Touch ID**. Jika Anda juga menyembunyikan Hitung Mundur, Anda akan menemukannya di folder **Tersembunyi** di bagian bawah Perpustakaan App.
+
+#### 3. Mulai ulang perangkat
 
 Memulai ulang biasanya mengatasi masalah widget sementara.
 
-### 2. Perbarui perangkat lunak
+### Jika widget tidak diperbarui
+
+#### 1. Mulai ulang perangkat
+
+Memulai ulang biasanya mengatasi masalah widget sementara.
+
+#### 2. Perbarui perangkat lunak
 
 Instal Hitung Mundur terbaru dan perbarui iOS, iPadOS, atau macOS ke versi terbaru yang tersedia untuk perangkat Anda.
 

@@ -2,7 +2,7 @@
 layout: resource-page
 locale: ro
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/ro/support/"
 title: Centru de ajutor
 meta_title: Numărătoare | Centru de ajutor
@@ -88,15 +88,34 @@ Instalează cea mai recentă versiune Numărătoare și actualizează iOS și wa
 - [Schimbarea imaginii de fundal pe iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Adăugarea și personalizarea widgeturilor pe Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Dacă Numărătoare nu apare în galeria de widgeturi, repornește dispozitivul și deschide aplicația cel puțin o dată.
+### Dacă lipsesc widgeturile Numărătoare
 
-Dacă un widget nu se actualizează, încearcă următoarele:
+Dacă Numărătoare nu apare în galeria de widgeturi sau widgeturile Numărătoare au dispărut, încearcă următoarele:
 
-### 1. Repornește dispozitivul
+#### 1. Deschide aplicația
+
+Asigură-te că ai deschis Numărătoare cel puțin o dată de la instalare.
+
+#### 2. Verifică dacă Numărătoare nu este blocată
+
+Pe iPhone și iPad, poți bloca o anumită aplicație astfel încât să necesite Face ID pentru a se deschide. Widgeturile nu sunt disponibile pentru o aplicație blocată. Pentru a debloca Numărătoare:
+
+- Atinge lung pictograma Numărătoare de pe ecranul principal.
+- Dacă meniul afișează **Nu impuneți utilizarea Face ID**, atinge opțiunea și confirmă.
+
+Astfel se deblochează doar Numărătoare. Face ID continuă să funcționeze pentru dispozitiv și pentru orice alte aplicații pe care le-ai blocat. Pe un dispozitiv cu Touch ID, opțiunea este **Nu impuneți utilizarea Touch ID**. Dacă ai ascuns și Numărătoare, o găsești în dosarul **Ascunse**, în partea de jos a bibliotecii de aplicații.
+
+#### 3. Repornește dispozitivul
 
 Repornirea rezolvă de obicei problemele temporare cu widgeturile.
 
-### 2. Actualizează software-ul
+### Dacă un widget nu se actualizează
+
+#### 1. Repornește dispozitivul
+
+Repornirea rezolvă de obicei problemele temporare cu widgeturile.
+
+#### 2. Actualizează software-ul
 
 Instalează cea mai recentă versiune Numărătoare și actualizează iOS, iPadOS sau macOS la cea mai recentă versiune disponibilă.
 

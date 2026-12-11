@@ -24,7 +24,7 @@ sections:
     title: Återbetalningar
   - id: contact
     title: Kontakt
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## iCloud-synkronisering
@@ -85,15 +85,34 @@ Installera den senaste versionen av Nedräkningar och uppdatera både iOS och wa
 - [Ändra bakgrunden på iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Lägga till och anpassa widgetar på Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Om Nedräkningar inte visas i widgetgalleriet startar du om enheten och kontrollerar att du har öppnat appen minst en gång.
+### Om Nedräkningar-widgetar saknas
 
-Om en widget inte uppdateras provar du följande:
+Om Nedräkningar inte visas i widgetgalleriet, eller om dina Nedräkningar-widgetar har försvunnit, provar du följande:
 
-### 1. Starta om enheten
+#### 1. Öppna appen
+
+Kontrollera att du har öppnat Nedräkningar minst en gång sedan du installerade den.
+
+#### 2. Kontrollera att Nedräkningar inte är låst
+
+På iPhone och iPad kan du låsa en enskild app så att den kräver Face ID för att öppnas. Widgetar är inte tillgängliga för en låst app. Så här låser du upp Nedräkningar:
+
+- Håll fingret på symbolen för Nedräkningar på hemskärmen.
+- Om menyn visar **Kräv inte Face ID** trycker du på det och bekräftar.
+
+Det här låser bara upp Nedräkningar. Face ID fortsätter att fungera för enheten och för andra appar som du har låst. På en enhet med Touch ID heter alternativet **Kräv inte Touch ID**. Om du även har gömt Nedräkningar hittar du den i mappen **Gömda** längst ned i appbiblioteket.
+
+#### 3. Starta om enheten
 
 Att starta om enheten löser vanligtvis tillfälliga widgetproblem.
 
-### 2. Uppdatera programvaran
+### Om en widget inte uppdateras
+
+#### 1. Starta om enheten
+
+Att starta om enheten löser vanligtvis tillfälliga widgetproblem.
+
+#### 2. Uppdatera programvaran
 
 Installera den senaste versionen av Nedräkningar och uppdatera iOS, iPadOS eller macOS till den senaste versionen som är tillgänglig för enheten.
 

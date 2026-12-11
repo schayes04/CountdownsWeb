@@ -24,7 +24,7 @@ sections:
     title: Refusjoner
   - id: contact
     title: Kontakt
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## iCloud-synkronisering
@@ -85,15 +85,34 @@ Installer den nyeste versjonen av Nedtellinger, og oppdater både iOS og watchOS
 - [Endre bakgrunnen på iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Legg til og tilpass widgeter på Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Hvis Nedtellinger ikke vises i widgetgalleriet, starter du enheten på nytt og kontrollerer at du har åpnet appen minst én gang.
+### Hvis Nedtellinger-widgeter mangler
 
-Hvis en widget ikke oppdateres, kan du prøve følgende:
+Hvis Nedtellinger ikke vises i widgetgalleriet, eller Nedtellinger-widgetene dine har forsvunnet, kan du prøve følgende:
 
-### 1. Start enheten på nytt
+#### 1. Åpne appen
+
+Kontroller at du har åpnet Nedtellinger minst én gang etter at du installerte den.
+
+#### 2. Kontroller at Nedtellinger ikke er låst
+
+På iPhone og iPad kan du låse en enkelt app slik at den krever Face ID for å åpnes. Widgeter er ikke tilgjengelige for en låst app. Slik låser du opp Nedtellinger:
+
+- Trykk og hold på Nedtellinger-symbolet på Hjem-skjermen.
+- Hvis menyen viser **Ikke krev Face ID**, trykker du på det og bekrefter.
+
+Dette låser bare opp Nedtellinger. Face ID fortsetter å fungere for enheten og for andre apper du har låst. På en enhet med Touch ID heter valget **Ikke krev Touch ID**. Hvis du også har skjult Nedtellinger, finner du den i **Skjult**-mappen nederst i Appbibliotek.
+
+#### 3. Start enheten på nytt
 
 Å starte enheten på nytt løser vanligvis midlertidige widgetproblemer.
 
-### 2. Oppdater programvaren
+### Hvis en widget ikke oppdateres
+
+#### 1. Start enheten på nytt
+
+Å starte enheten på nytt løser vanligvis midlertidige widgetproblemer.
+
+#### 2. Oppdater programvaren
 
 Installer den nyeste versjonen av Nedtellinger, og oppdater iOS, iPadOS eller macOS til den nyeste versjonen som er tilgjengelig for enheten din.
 

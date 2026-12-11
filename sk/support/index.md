@@ -24,7 +24,7 @@ sections:
     title: Refundácie
   - id: contact
     title: Kontakt
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## Synchronizácia s iCloudom
@@ -85,15 +85,34 @@ Nainštalujte najnovšiu verziu aplikácie Odpočty a aktualizujte iOS aj watchO
 - [Zmena tapety na iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Pridávanie a prispôsobenie widgetov na Macu]({% include apple-support-url.html key="mac_widgets" %})
 
-Ak sa Odpočty nezobrazujú v galérii widgetov, reštartujte zariadenie a uistite sa, že ste apku otvorili aspoň raz.
+### Ak chýbajú widgety aplikácie Odpočty
 
-Ak sa widget neaktualizuje, skúste nasledovné:
+Ak sa Odpočty nezobrazujú v galérii widgetov alebo widgety aplikácie Odpočty zmizli, skúste nasledovné:
 
-### 1. Reštartujte zariadenie
+#### 1. Otvorte apku
+
+Uistite sa, že ste aplikáciu Odpočty od inštalácie aspoň raz otvorili.
+
+#### 2. Skontrolujte, či aplikácia Odpočty nie je zamknutá
+
+Na iPhone a iPade môžete zamknúť jednotlivú aplikáciu tak, aby sa otvárala iba cez Face ID. Pre zamknutú aplikáciu nie sú widgety k dispozícii. Odomknutie aplikácie Odpočty:
+
+- Podržte prst na ikone aplikácie Odpočty na ploche.
+- Ak sa v menu zobrazuje **Nevyžadovať Face ID**, klepnite na túto položku a potvrďte.
+
+Takto sa odomkne iba aplikácia Odpočty. Face ID naďalej funguje pre vaše zariadenie aj pre ďalšie aplikácie, ktoré ste zamkli. Na zariadení s Touch ID je možnosť **Nevyžadovať Touch ID**. Ak ste aplikáciu Odpočty aj skryli, nájdete ju v priečinku **Skryté** v dolnej časti knižnice aplikácií.
+
+#### 3. Reštartujte zariadenie
 
 Reštartovanie zariadenia zvyčajne vyrieši dočasné problémy s widgetmi.
 
-### 2. Aktualizujte softvér
+### Ak sa widget neaktualizuje
+
+#### 1. Reštartujte zariadenie
+
+Reštartovanie zariadenia zvyčajne vyrieši dočasné problémy s widgetmi.
+
+#### 2. Aktualizujte softvér
 
 Nainštalujte najnovšiu verziu aplikácie Odpočty a aktualizujte iOS, iPadOS alebo macOS na najnovšiu verziu dostupnú pre vaše zariadenie.
 

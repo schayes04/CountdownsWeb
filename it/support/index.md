@@ -7,7 +7,7 @@ title: Centro assistenza
 meta_title: "Centro assistenza Contatore | Aiuto per iCloud, widget e Apple Watch"
 description: "Ricevi assistenza per la sincronizzazione iCloud e Apple Watch di Contatore, i widget, la condivisione in famiglia, le versioni dei sistemi operativi supportate, i rimborsi e altro ancora."
 intro: "Trova le risposte alle domande più frequenti su Contatore e segui i passaggi per risolvere i problemi sui tuoi dispositivi Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: Sincronizzazione iCloud
@@ -85,15 +85,34 @@ Installa l’ultima versione di Contatore e aggiorna sia iOS sia watchOS alle ve
 - [Modificare lo sfondo di iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Aggiungere e personalizzare i widget su Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Se Contatore non appare nella galleria dei widget, riavvia il dispositivo e assicurati di aver aperto l’app almeno una volta.
+### Se mancano i widget di Contatore
 
-Se un widget non si aggiorna, prova quanto segue:
+Se Contatore non appare nella galleria dei widget, oppure i widget di Contatore sono scomparsi, prova quanto segue:
 
-### 1. Riavvia il dispositivo
+#### 1. Apri l’app
+
+Assicurati di aver aperto Contatore almeno una volta dopo averla installata.
+
+#### 2. Assicurati che Contatore non sia bloccata
+
+Su iPhone e iPad puoi bloccare una singola app in modo che richieda Face ID per aprirsi. I widget non sono disponibili per un’app bloccata. Per sbloccare Contatore:
+
+- Tocca e tieni premuta l’icona di Contatore nella schermata Home.
+- Se il menu mostra **Non richiedere Face ID**, toccalo e conferma.
+
+In questo modo sblocchi solo Contatore. Face ID continua a funzionare per il dispositivo e per le altre app che hai bloccato. Su un dispositivo con Touch ID, l’opzione è **Non richiedere Touch ID**. Se hai anche nascosto Contatore, la trovi nella cartella **Nascoste** in fondo alla libreria app.
+
+#### 3. Riavvia il dispositivo
 
 Riavviare il dispositivo in genere risolve i problemi temporanei dei widget.
 
-### 2. Aggiorna il software
+### Se un widget non si aggiorna
+
+#### 1. Riavvia il dispositivo
+
+Riavviare il dispositivo in genere risolve i problemi temporanei dei widget.
+
+#### 2. Aggiorna il software
 
 Installa l’ultima versione di Contatore e aggiorna iOS, iPadOS o macOS alla versione più recente disponibile per il tuo dispositivo.
 

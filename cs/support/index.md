@@ -2,7 +2,7 @@
 layout: resource-page
 locale: cs
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/cs/support/"
 title: Centrum nápovědy
 meta_title: Odpočty | Centrum nápovědy
@@ -88,15 +88,34 @@ Nainstalujte nejnovější verzi aplikace Odpočty a aktualizujte iOS i watchOS 
 - [Změna tapety iPhonu]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Přidání a přizpůsobení widgetů na Macu]({% include apple-support-url.html key="mac_widgets" %})
 
-Pokud se Odpočty nezobrazují v galerii widgetů, restartujte zařízení a alespoň jednou aplikaci otevřete.
+### Pokud widgety Odpočty chybí
 
-Pokud se widget neaktualizuje, zkuste následující:
+Pokud se Odpočty nezobrazují v galerii widgetů nebo widgety Odpočty zmizely, zkuste následující:
 
-### 1. Restartujte zařízení
+#### 1. Otevřete aplikaci
+
+Ujistěte se, že jste aplikaci Odpočty od instalace alespoň jednou otevřeli.
+
+#### 2. Zkontrolujte, že aplikace Odpočty není zamčená
+
+Na iPhonu a iPadu můžete zamknout jednotlivou aplikaci tak, aby se otevírala jen přes Face ID. Pro zamčenou aplikaci nejsou widgety k dispozici. Odemknutí aplikace Odpočty:
+
+- Podržte prst na ikoně aplikace Odpočty na ploše.
+- Pokud nabídka obsahuje **Nepožadovat Face ID**, klepněte na tuto položku a potvrďte.
+
+Tím odemknete jen aplikaci Odpočty. Face ID dál funguje pro vaše zařízení i pro další aplikace, které jste zamkli. Na zařízení s Touch ID je volba **Nepožadovat Touch ID**. Pokud jste aplikaci Odpočty také skryli, najdete ji ve složce **Skryté** v dolní části knihovny aplikací.
+
+#### 3. Restartujte zařízení
 
 Restart obvykle vyřeší dočasné potíže s widgety.
 
-### 2. Aktualizujte software
+### Pokud se widget neaktualizuje
+
+#### 1. Restartujte zařízení
+
+Restart obvykle vyřeší dočasné potíže s widgety.
+
+#### 2. Aktualizujte software
 
 Nainstalujte nejnovější verzi aplikace Odpočty a nejnovější dostupný iOS, iPadOS nebo macOS pro své zařízení.
 

@@ -7,7 +7,7 @@ title: Yardım Merkezi
 meta_title: Geri Sayım Yardım Merkezi | iCloud, Widget'lar ve Apple Watch Yardımı
 description: Geri Sayım için iCloud ve Apple Watch eşzamanlama, widget'lar, Aile Paylaşımı, desteklenen işletim sistemi sürümleri, para iadesi ve daha fazlasıyla ilgili yardım alın.
 intro: Geri Sayım ile ilgili sık sorulan soruların yanıtlarını bulun ve Apple aygıtlarınız için sorun giderme adımlarını izleyin.
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: iCloud Eşzamanlama
@@ -85,15 +85,34 @@ Geri Sayım uygulamasının en son sürümünü yükleyin ve hem iOS'i hem watch
 - [iPhone duvar kağıdını değiştirme]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Mac'te widget'lar ekleme ve özelleştirme]({% include apple-support-url.html key="mac_widgets" %})
 
-Geri Sayım widget galerisinde görünmüyorsa aygıtınızı yeniden başlatın ve uygulamayı en az bir kez açtığınızdan emin olun.
+### Geri Sayım widget'ları görünmüyorsa
 
-Bir widget güncellenmiyorsa aşağıdakileri deneyin:
+Geri Sayım widget galerisinde görünmüyorsa veya Geri Sayım widget'larınız kaybolduysa aşağıdakileri deneyin:
 
-### 1. Aygıtınızı yeniden başlatın
+#### 1. Uygulamayı açın
+
+Geri Sayım'ı yükledikten sonra en az bir kez açtığınızdan emin olun.
+
+#### 2. Geri Sayım'ın kilitli olmadığından emin olun
+
+iPhone ve iPad'de tek bir uygulamayı, açılması için Face ID gerektirecek şekilde kilitleyebilirsiniz. Kilitli bir uygulama için widget'lar kullanılamaz. Geri Sayım'ın kilidini açmak için:
+
+- Ana Ekran'da Geri Sayım simgesine dokunup basılı tutun.
+- Menüde **Face ID Gerekmesin** görünüyorsa ona dokunun ve onaylayın.
+
+Bu işlem yalnızca Geri Sayım'ın kilidini açar. Face ID, aygıtınız ve kilitlediğiniz diğer uygulamalar için çalışmaya devam eder. Touch ID'li bir aygıtta seçenek **Touch ID Gerekmesin** olarak görünür. Geri Sayım'ı ayrıca gizlediyseniz onu Uygulama Arşivi'nin en altındaki **Gizli** klasöründe bulabilirsiniz.
+
+#### 3. Aygıtınızı yeniden başlatın
 
 Aygıtınızı yeniden başlatmak geçici widget sorunlarını genellikle çözer.
 
-### 2. Yazılımınızı güncelleyin
+### Bir widget güncellenmiyorsa
+
+#### 1. Aygıtınızı yeniden başlatın
+
+Aygıtınızı yeniden başlatmak geçici widget sorunlarını genellikle çözer.
+
+#### 2. Yazılımınızı güncelleyin
 
 Geri Sayım uygulamasının en son sürümünü yükleyin ve iOS, iPadOS veya macOS'i aygıtınız için kullanılabilen en son sürüme güncelleyin.
 

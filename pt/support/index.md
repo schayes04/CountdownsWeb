@@ -7,7 +7,7 @@ title: Centro de ajuda
 meta_title: "Centro de ajuda Contagem | Ajuda sobre iCloud, widgets e Apple Watch"
 description: "Obtenha ajuda com a sincronização do iCloud e do Apple Watch do Contagem, widgets, Partilha com a família, versões de sistemas operativos suportadas, reembolsos e muito mais."
 intro: "Encontre respostas a perguntas comuns sobre o Contagem e siga os passos de resolução de problemas para os seus dispositivos Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: Sincronização do iCloud
@@ -85,15 +85,34 @@ Instale a versão mais recente de Contagem e atualize o iOS e o watchOS para as 
 - [Alterar o fundo do iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Adicionar e personalizar widgets no Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Se Contagem não aparecer na galeria de widgets, reinicie o dispositivo e certifique-se de que abriu a app pelo menos uma vez.
+### Se os widgets de Contagem desapareceram
 
-Se um widget não estiver a atualizar, experimente o seguinte:
+Se Contagem não aparecer na galeria de widgets, ou se os seus widgets de Contagem desapareceram, experimente o seguinte:
 
-### 1. Reinicie o dispositivo
+#### 1. Abra a app
+
+Certifique-se de que abriu Contagem pelo menos uma vez desde que a instalou.
+
+#### 2. Confirme que Contagem não está bloqueada
+
+No iPhone e no iPad, pode bloquear uma app específica para que peça o Face ID ao abrir. Os widgets não estão disponíveis para uma app bloqueada. Para desbloquear Contagem:
+
+- Mantenha o dedo sobre o ícone de Contagem no ecrã principal.
+- Se o menu mostrar **Não pedir Face ID**, toque na opção e confirme.
+
+Isto só desbloqueia Contagem. O Face ID continua a funcionar no seu dispositivo e em quaisquer outras apps que tenha bloqueado. Num dispositivo com Touch ID, a opção é **Não pedir Touch ID**. Se também ocultou Contagem, encontra-a na pasta **Oculto**, na parte inferior da biblioteca de aplicações.
+
+#### 3. Reinicie o dispositivo
 
 Reiniciar o dispositivo normalmente resolve problemas temporários de widgets.
 
-### 2. Atualize o software
+### Se um widget não estiver a atualizar
+
+#### 1. Reinicie o dispositivo
+
+Reiniciar o dispositivo normalmente resolve problemas temporários de widgets.
+
+#### 2. Atualize o software
 
 Instale a versão mais recente de Contagem e atualize o iOS, iPadOS ou macOS para a versão mais recente disponível para o seu dispositivo.
 

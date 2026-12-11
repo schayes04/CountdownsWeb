@@ -24,7 +24,7 @@ sections:
     title: Hyvitykset
   - id: contact
     title: Yhteystiedot
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## iCloud-synkronointi
@@ -85,15 +85,34 @@ Asenna Laskurit-sovelluksen uusin versio ja päivitä sekä iOS että watchOS la
 - [iPhonen taustakuvan vaihtaminen]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Widgetien lisääminen ja muokkaaminen Macissa]({% include apple-support-url.html key="mac_widgets" %})
 
-Jos Laskurit ei näy widget-galleriassa, käynnistä laitteesi uudelleen ja varmista, että olet avannut apin vähintään kerran.
+### Jos Laskurit-widgetit puuttuvat
 
-Jos widget ei päivity, kokeile seuraavaa:
+Jos Laskurit ei näy widget-galleriassa tai Laskurit-widgetit ovat kadonneet, kokeile seuraavaa:
 
-### 1. Käynnistä laitteesi uudelleen
+#### 1. Avaa appi
+
+Varmista, että olet avannut Laskurit-apin vähintään kerran asennuksen jälkeen.
+
+#### 2. Varmista, ettei Laskurit ole lukittu
+
+iPhonessa ja iPadissa voit lukita yksittäisen apin niin, että sen avaaminen vaatii Face ID:n. Lukitulle apille ei ole saatavilla widgetejä. Näin poistat Laskurit-apin lukituksen:
+
+- Pidä sormea Laskurit-apin symbolin päällä Koti-valikossa.
+- Jos valikossa näkyy **Älä vaadi Face ID:tä**, napauta sitä ja vahvista.
+
+Tämä poistaa lukituksen vain Laskurit-apista. Face ID toimii edelleen laitteellasi ja muissa lukitsemissasi apeissa. Touch ID -laitteessa valinta on **Älä vaadi Touch ID:tä**. Jos olet myös kätkenyt Laskurit-apin, löydät sen Appikirjaston alareunan **Kätketyt**-kansiosta.
+
+#### 3. Käynnistä laitteesi uudelleen
 
 Laitteen uudelleenkäynnistys ratkaisee yleensä tilapäiset widget-ongelmat.
 
-### 2. Päivitä ohjelmistosi
+### Jos widget ei päivity
+
+#### 1. Käynnistä laitteesi uudelleen
+
+Laitteen uudelleenkäynnistys ratkaisee yleensä tilapäiset widget-ongelmat.
+
+#### 2. Päivitä ohjelmistosi
 
 Asenna Laskurit-sovelluksen uusin versio ja päivitä iOS, iPadOS tai macOS laitteellesi saatavilla olevaan uusimpaan versioon.
 

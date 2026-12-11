@@ -24,7 +24,7 @@ sections:
     title: Zwroty środków
   - id: contact
     title: Kontakt
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 ---
 
 ## Synchronizacja z iCloud
@@ -85,15 +85,34 @@ Zainstaluj najnowszą wersję aplikacji Odliczanie i uaktualnij zarówno iOS, ja
 - [Zmiana tapety iPhone’a]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Dodawanie i dostosowywanie widżetów na Macu]({% include apple-support-url.html key="mac_widgets" %})
 
-Jeśli Odliczanie nie pojawia się w galerii widżetów, uruchom urządzenie ponownie i upewnij się, że co najmniej raz otwarto aplikację.
+### Jeśli brakuje widżetów aplikacji Odliczanie
 
-Jeśli widżet się nie aktualizuje, spróbuj wykonać poniższe czynności:
+Jeśli Odliczanie nie pojawia się w galerii widżetów lub widżety aplikacji Odliczanie zniknęły, spróbuj wykonać poniższe czynności:
 
-### 1. Uruchom ponownie urządzenie
+#### 1. Otwórz aplikację
+
+Upewnij się, że od instalacji co najmniej raz otwarto aplikację Odliczanie.
+
+#### 2. Sprawdź, czy aplikacja Odliczanie nie jest zablokowana
+
+Na iPhonie i iPadzie możesz zablokować wybraną aplikację, aby do jej otwarcia wymagany był Face ID. Widżety nie są dostępne dla zablokowanych aplikacji. Aby odblokować aplikację Odliczanie:
+
+- Dotknij ikony aplikacji Odliczanie na ekranie początkowym i przytrzymaj ją.
+- Jeśli w menu widać opcję **Nie wymagaj Face ID**, stuknij ją i potwierdź.
+
+Spowoduje to odblokowanie tylko aplikacji Odliczanie. Face ID nadal działa na urządzeniu i w innych zablokowanych przez Ciebie aplikacjach. Na urządzeniu z Touch ID opcja nazywa się **Nie wymagaj Touch ID**. Jeśli aplikacja Odliczanie została też ukryta, znajdziesz ją w folderze **Ukryte** na dole biblioteki aplikacji.
+
+#### 3. Uruchom ponownie urządzenie
 
 Ponowne uruchomienie urządzenia zwykle rozwiązuje tymczasowe problemy z widżetami.
 
-### 2. Uaktualnij oprogramowanie
+### Jeśli widżet się nie aktualizuje
+
+#### 1. Uruchom ponownie urządzenie
+
+Ponowne uruchomienie urządzenia zwykle rozwiązuje tymczasowe problemy z widżetami.
+
+#### 2. Uaktualnij oprogramowanie
 
 Zainstaluj najnowszą wersję aplikacji Odliczanie i uaktualnij iOS, iPadOS lub macOS do najnowszej wersji dostępnej dla Twojego urządzenia.
 

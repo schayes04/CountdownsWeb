@@ -7,7 +7,7 @@ title: Centre d’assistance
 meta_title: "Centre d’assistance Décomptes | Aide iCloud, widgets et Apple Watch"
 description: "Obtenez de l’aide concernant la synchronisation iCloud et Apple Watch de Décomptes, les widgets, le partage familial, les versions de systèmes d’exploitation prises en charge, les remboursements, et plus encore."
 intro: "Trouvez les réponses aux questions fréquentes sur Décomptes et suivez les étapes de dépannage pour vos appareils Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: Synchronisation iCloud
@@ -85,15 +85,34 @@ Installez la dernière version de Décomptes et mettez à jour iOS et watchOS ve
 - [Modifier le fond d’écran de votre iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Ajouter et personnaliser des widgets sur Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Si Décomptes n’apparaît pas dans la galerie de widgets, redémarrez votre appareil et assurez-vous d’avoir ouvert l’app au moins une fois.
+### Si les widgets Décomptes ont disparu
 
-Si un widget ne se met pas à jour, essayez ce qui suit :
+Si Décomptes n’apparaît pas dans la galerie de widgets, ou si vos widgets Décomptes ont disparu, essayez ce qui suit :
 
-### 1. Redémarrez votre appareil
+#### 1. Ouvrez l’app
+
+Assurez-vous d’avoir ouvert Décomptes au moins une fois depuis son installation.
+
+#### 2. Vérifiez que Décomptes n’est pas verrouillée
+
+Sur iPhone et iPad, vous pouvez verrouiller une app en particulier pour qu’elle demande Face ID à l’ouverture. Les widgets ne sont pas disponibles pour une app verrouillée. Pour déverrouiller Décomptes :
+
+- Maintenez le doigt sur l’icône de Décomptes sur l’écran d’accueil.
+- Si le menu affiche **Ne pas exiger Face ID**, touchez cette option, puis confirmez.
+
+Seule Décomptes est déverrouillée. Face ID continue de fonctionner pour votre appareil et pour les autres apps que vous avez verrouillées. Sur un appareil doté de Touch ID, l’option s’appelle **Ne pas exiger Touch ID**. Si vous avez également masqué Décomptes, vous la trouverez dans le dossier **Masquées**, en bas de la bibliothèque d’apps.
+
+#### 3. Redémarrez votre appareil
 
 Redémarrer votre appareil résout généralement les problèmes temporaires liés aux widgets.
 
-### 2. Mettez à jour vos logiciels
+### Si un widget ne se met pas à jour
+
+#### 1. Redémarrez votre appareil
+
+Redémarrer votre appareil résout généralement les problèmes temporaires liés aux widgets.
+
+#### 2. Mettez à jour vos logiciels
 
 Installez la dernière version de Décomptes et mettez à jour iOS, iPadOS ou macOS vers la dernière version disponible pour votre appareil.
 

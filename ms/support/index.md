@@ -2,7 +2,7 @@
 layout: resource-page
 locale: ms
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/ms/support/"
 title: Pusat Bantuan
 meta_title: Kiraan Detik | Pusat Bantuan
@@ -88,15 +88,34 @@ Pasang Kiraan Detik terkini dan kemas kini iOS serta watchOS kepada versi terkin
 - [Menukar kertas dinding iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Menambah dan menyesuaikan widget pada Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Jika Kiraan Detik tidak muncul dalam galeri widget, mulakan semula peranti dan pastikan anda telah membuka aplikasi sekurang-kurangnya sekali.
+### Jika widget Kiraan Detik hilang
 
-Jika widget tidak dikemas kini, cuba langkah berikut:
+Jika Kiraan Detik tidak muncul dalam galeri widget, atau widget Kiraan Detik anda telah hilang, cuba langkah berikut:
 
-### 1. Mulakan semula peranti
+#### 1. Buka aplikasi
+
+Pastikan anda telah membuka Kiraan Detik sekurang-kurangnya sekali sejak memasangnya.
+
+#### 2. Pastikan Kiraan Detik tidak dikunci
+
+Pada iPhone dan iPad, anda boleh mengunci aplikasi tertentu supaya ia memerlukan Face ID untuk dibuka. Widget tidak tersedia untuk aplikasi yang dikunci. Untuk membuka kunci Kiraan Detik:
+
+- Sentuh dan tahan ikon Kiraan Detik pada Skrin Utama anda.
+- Jika menu menunjukkan **Tidak Perlukan Face ID**, ketik pilihan itu dan sahkan.
+
+Ini hanya membuka kunci Kiraan Detik. Face ID terus berfungsi untuk peranti anda dan untuk aplikasi lain yang telah anda kunci. Pada peranti dengan Touch ID, pilihannya ialah **Tidak Perlukan Touch ID**. Jika anda turut menyembunyikan Kiraan Detik, anda akan menemuinya dalam folder **Tersembunyi** di bahagian bawah Pustaka App.
+
+#### 3. Mulakan semula peranti
 
 Memulakan semula peranti biasanya menyelesaikan masalah widget sementara.
 
-### 2. Kemas kini perisian
+### Jika widget tidak dikemas kini
+
+#### 1. Mulakan semula peranti
+
+Memulakan semula peranti biasanya menyelesaikan masalah widget sementara.
+
+#### 2. Kemas kini perisian
 
 Pasang Kiraan Detik terkini dan kemas kini iOS, iPadOS atau macOS kepada versi terkini yang tersedia untuk peranti anda.
 

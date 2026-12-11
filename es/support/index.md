@@ -7,7 +7,7 @@ title: Centro de ayuda
 meta_title: "Centro de ayuda de Cuentas atrás | Ayuda sobre iCloud, widgets y Apple Watch"
 description: "Obtén ayuda con la sincronización de iCloud y Apple Watch de Cuentas atrás, widgets, En familia, versiones de sistemas operativos compatibles, reembolsos y más."
 intro: "Encuentra respuestas a preguntas frecuentes sobre Cuentas atrás y sigue los pasos para solucionar problemas en tus dispositivos Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: Sincronización con iCloud
@@ -85,15 +85,34 @@ Instala la versión más reciente de Cuentas atrás y actualiza tanto iOS como w
 - [Cambiar el fondo de pantalla del iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Añadir y personalizar widgets en el Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Si Cuentas atrás no aparece en la galería de widgets, reinicia el dispositivo y asegúrate de haber abierto la app al menos una vez.
+### Si faltan los widgets de Cuentas atrás
 
-Si un widget no se actualiza, prueba lo siguiente:
+Si Cuentas atrás no aparece en la galería de widgets, o tus widgets de Cuentas atrás han desaparecido, prueba lo siguiente:
 
-### 1. Reinicia el dispositivo
+#### 1. Abre la app
+
+Asegúrate de haber abierto Cuentas atrás al menos una vez desde que la instalaste.
+
+#### 2. Comprueba que Cuentas atrás no esté bloqueada
+
+En el iPhone y el iPad, puedes bloquear una app concreta para que pida Face ID al abrirla. Los widgets no están disponibles para una app bloqueada. Para desbloquear Cuentas atrás:
+
+- Mantén pulsado el icono de Cuentas atrás en la pantalla de inicio.
+- Si el menú muestra **No requerir Face ID**, tócalo y confirma.
+
+Esto solo desbloquea Cuentas atrás. Face ID sigue funcionando para tu dispositivo y para cualquier otra app que hayas bloqueado. En un dispositivo con Touch ID, la opción es **No requerir Touch ID**. Si también has ocultado Cuentas atrás, la encontrarás en la carpeta **Ocultas**, al final de la biblioteca de apps.
+
+#### 3. Reinicia el dispositivo
 
 Reiniciar el dispositivo suele resolver problemas temporales con los widgets.
 
-### 2. Actualiza el software
+### Si un widget no se actualiza
+
+#### 1. Reinicia el dispositivo
+
+Reiniciar el dispositivo suele resolver problemas temporales con los widgets.
+
+#### 2. Actualiza el software
 
 Instala la versión más reciente de Cuentas atrás y actualiza iOS, iPadOS o macOS a la versión más reciente disponible para tu dispositivo.
 

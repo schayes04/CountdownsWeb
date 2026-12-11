@@ -7,7 +7,7 @@ title: "Centre d'ajuda"
 meta_title: "Centre d'ajuda de Compte enrere | Ajuda sobre iCloud, ginys i Apple Watch"
 description: "Obtén ajuda amb la sincronització d'iCloud i Apple Watch de Compte enrere, els ginys, Compartir en família, les versions de sistemes operatius compatibles, els reemborsaments i més."
 intro: "Troba respostes a preguntes habituals sobre Compte enrere i segueix els passos de resolució de problemes per als teus dispositius Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: "Sincronització d'iCloud"
@@ -85,15 +85,34 @@ Instal·la l'última versió de Compte enrere i actualitza tant iOS com watchOS 
 - [Canviar el fons de pantalla de l'iPhone (en anglès)]({% include apple-support-url.html key="iphone_wallpaper" %}){: hreflang="en"}
 - [Afegir i personalitzar ginys al Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Si Compte enrere no apareix a la galeria de ginys, reinicia el dispositiu i assegura't d'haver obert l'app almenys una vegada.
+### Si falten els ginys de Compte enrere
 
-Si un giny no s'actualitza, prova el següent:
+Si Compte enrere no apareix a la galeria de ginys, o els ginys de Compte enrere han desaparegut, prova el següent:
 
-### 1. Reinicia el dispositiu
+#### 1. Obre l'app
+
+Assegura't d'haver obert Compte enrere almenys una vegada des que la vas instal·lar.
+
+#### 2. Comprova que Compte enrere no estigui bloquejada
+
+A l'iPhone i l'iPad, pots bloquejar una app concreta perquè demani el Face ID per obrir-la. Els ginys no estan disponibles per a una app bloquejada. Per desbloquejar Compte enrere:
+
+- Mantén premuda la icona de Compte enrere a la pantalla d'inici.
+- Si el menú mostra **No demanis el Face ID**, toca-ho i confirma-ho.
+
+Això només desbloqueja Compte enrere. El Face ID continua funcionant per al dispositiu i per a qualsevol altra app que hagis bloquejat. En un dispositiu amb Touch ID, l'opció és **No demanis el Touch ID**. Si també has amagat Compte enrere, la trobaràs a la carpeta d'apps ocultes, a la part inferior de la biblioteca d'apps.
+
+#### 3. Reinicia el dispositiu
 
 Reiniciar el dispositiu normalment resol els problemes temporals dels ginys.
 
-### 2. Actualitza el programari
+### Si un giny no s'actualitza
+
+#### 1. Reinicia el dispositiu
+
+Reiniciar el dispositiu normalment resol els problemes temporals dels ginys.
+
+#### 2. Actualitza el programari
 
 Instal·la l'última versió de Compte enrere i actualitza iOS, iPadOS o macOS a l'última versió disponible per al teu dispositiu.
 

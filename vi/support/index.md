@@ -2,7 +2,7 @@
 layout: resource-page
 locale: vi
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/vi/support/"
 title: Trung tâm trợ giúp
 meta_title: Đếm ngược | Trung tâm trợ giúp
@@ -88,15 +88,34 @@ Cài Đếm ngược mới nhất và cập nhật iOS cùng watchOS lên phiên
 - [Đổi hình nền iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Thêm và tùy chỉnh tiện ích trên Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Nếu Đếm ngược không xuất hiện trong thư viện tiện ích, hãy khởi động lại thiết bị và đảm bảo đã mở ứng dụng ít nhất một lần.
+### Nếu tiện ích Đếm ngược bị mất
 
-Nếu tiện ích không cập nhật, hãy thử:
+Nếu Đếm ngược không xuất hiện trong thư viện tiện ích hoặc các tiện ích Đếm ngược của bạn đã biến mất, hãy thử:
 
-### 1. Khởi động lại thiết bị
+#### 1. Mở ứng dụng
+
+Đảm bảo bạn đã mở Đếm ngược ít nhất một lần kể từ khi cài đặt.
+
+#### 2. Đảm bảo Đếm ngược không bị khóa
+
+Trên iPhone và iPad, bạn có thể khóa riêng một ứng dụng để yêu cầu Face ID khi mở. Tiện ích không khả dụng cho ứng dụng bị khóa. Để mở khóa Đếm ngược:
+
+- Chạm và giữ biểu tượng Đếm ngược trên Màn hình chính.
+- Nếu menu hiển thị **Không yêu cầu Face ID**, hãy chạm vào đó và xác nhận.
+
+Thao tác này chỉ mở khóa Đếm ngược. Face ID vẫn hoạt động cho thiết bị của bạn và cho mọi ứng dụng khác bạn đã khóa. Trên thiết bị có Touch ID, tùy chọn là **Không yêu cầu Touch ID**. Nếu bạn cũng đã ẩn Đếm ngược, bạn sẽ tìm thấy ứng dụng trong thư mục **Bị ẩn** ở cuối Thư viện ứng dụng.
+
+#### 3. Khởi động lại thiết bị
 
 Khởi động lại thường giải quyết sự cố tiện ích tạm thời.
 
-### 2. Cập nhật phần mềm
+### Nếu tiện ích không cập nhật
+
+#### 1. Khởi động lại thiết bị
+
+Khởi động lại thường giải quyết sự cố tiện ích tạm thời.
+
+#### 2. Cập nhật phần mềm
 
 Cài Đếm ngược mới nhất và cập nhật iOS, iPadOS hoặc macOS lên phiên bản mới nhất có sẵn cho thiết bị.
 

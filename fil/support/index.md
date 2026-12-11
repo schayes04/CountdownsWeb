@@ -2,7 +2,7 @@
 layout: resource-page
 locale: fil
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/fil/support/"
 title: Sentro ng Tulong
 meta_title: Bilang Paurong | Sentro ng Tulong
@@ -88,15 +88,34 @@ I-install ang pinakabagong Bilang Paurong at i-update ang iOS at watchOS sa pina
 - [Palitan ang wallpaper ng iPhone (sa Ingles)]({% include apple-support-url.html key="iphone_wallpaper" %}){: hreflang="en"}
 - [Magdagdag at mag-customize ng widget sa Mac (sa Ingles)]({% include apple-support-url.html key="mac_widgets" %}){: hreflang="en"}
 
-Kung wala ang Bilang Paurong sa widget gallery, i-restart ang device at tiyaking nabuksan mo na ang app kahit isang beses.
+### Kung nawawala ang mga widget ng Bilang Paurong
 
-Kung hindi nag-a-update ang widget, subukan ang sumusunod:
+Kung wala ang Bilang Paurong sa widget gallery, o nawala ang iyong mga widget ng Bilang Paurong, subukan ang sumusunod:
 
-### 1. I-restart ang device
+#### 1. Buksan ang app
+
+Tiyaking nabuksan mo na ang Bilang Paurong kahit isang beses mula nang i-install mo ito.
+
+#### 2. Tiyaking hindi naka-lock ang Bilang Paurong
+
+Sa iPhone at iPad, puwede mong i-lock ang isang partikular na app para kailanganin nito ang Face ID bago mabuksan. Hindi available ang mga widget para sa naka-lock na app. Para i-unlock ang Bilang Paurong:
+
+- Pindutin nang matagal ang icon ng Bilang Paurong sa iyong Home Screen.
+- Kung makita mo sa menu ang **Don't Require Face ID**, i-tap ito at kumpirmahin.
+
+Ang Bilang Paurong lang ang ia-unlock nito. Patuloy na gagana ang Face ID para sa iyong device at sa iba pang app na na-lock mo. Sa device na may Touch ID, ang opsyon ay **Don't Require Touch ID**. Kung itinago mo rin ang Bilang Paurong, makikita mo ito sa **Hidden** folder sa ibaba ng App Library.
+
+#### 3. I-restart ang device
 
 Karaniwang naaayos ng restart ang pansamantalang problema sa widget.
 
-### 2. I-update ang software
+### Kung hindi nag-a-update ang widget
+
+#### 1. I-restart ang device
+
+Karaniwang naaayos ng restart ang pansamantalang problema sa widget.
+
+#### 2. I-update ang software
 
 I-install ang pinakabagong Bilang Paurong at i-update ang iOS, iPadOS, o macOS sa pinakabagong available na bersyon.
 

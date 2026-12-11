@@ -2,7 +2,7 @@
 layout: resource-page
 locale: en
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: /support/
 title: Help Center
 meta_title: Countdowns Help Center | iCloud, Widgets & Apple Watch Help
@@ -85,15 +85,34 @@ Install the latest version of Countdowns and update both iOS and watchOS to the 
 - [Change your iPhone wallpaper]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Add and customize widgets on Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-If Countdowns does not appear in the widget gallery, restart your device and make sure you have opened the app at least once.
+### If Countdowns widgets are missing
 
-If a widget is not updating, try the following:
+If Countdowns does not appear in the widget gallery, or your Countdowns widgets have disappeared, try the following:
 
-### 1. Restart your device
+#### 1. Open the app
+
+Make sure you have opened Countdowns at least once since installing it.
+
+#### 2. Make sure Countdowns isn't locked
+
+On iPhone and iPad, you can lock an individual app so it needs Face ID to open. Widgets aren't available for a locked app. To unlock Countdowns:
+
+- Touch and hold the Countdowns icon on your Home Screen.
+- If the menu shows **Don't Require Face ID**, tap it and confirm.
+
+This only unlocks Countdowns. Face ID keeps working for your device and for any other apps you've locked. On a device with Touch ID, the option is **Don't Require Touch ID**. If you also hid Countdowns, you'll find it in the **Hidden** folder at the bottom of App Library.
+
+#### 3. Restart your device
 
 Restarting your device typically resolves temporary widget issues.
 
-### 2. Update your software
+### If a widget is not updating
+
+#### 1. Restart your device
+
+Restarting your device typically resolves temporary widget issues.
+
+#### 2. Update your software
 
 Install the latest version of Countdowns and update iOS, iPadOS, or macOS to the latest version available for your device.
 

@@ -7,7 +7,7 @@ title: Centro de ayuda
 meta_title: "Centro de ayuda de Contadores | Ayuda sobre iCloud, widgets y Apple Watch"
 description: "Obtén ayuda con la sincronización de iCloud y Apple Watch de Contadores, widgets, En familia, versiones de sistemas operativos compatibles, reembolsos y más."
 intro: "Encuentra respuestas a preguntas frecuentes sobre Contadores y sigue los pasos para solucionar problemas en tus dispositivos Apple."
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 sections:
   - id: icloud-sync
     title: Sincronización con iCloud
@@ -85,15 +85,34 @@ Instala la versión más reciente de Contadores y actualiza tanto iOS como watch
 - [Cambiar el fondo de pantalla del iPhone]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Agregar y personalizar widgets en el Mac]({% include apple-support-url.html key="mac_widgets" %})
 
-Si Contadores no aparece en la galería de widgets, reinicia el dispositivo y asegúrate de haber abierto la app al menos una vez.
+### Si faltan los widgets de Contadores
 
-Si un widget no se actualiza, prueba lo siguiente:
+Si Contadores no aparece en la galería de widgets, o tus widgets de Contadores desaparecieron, prueba lo siguiente:
 
-### 1. Reinicia el dispositivo
+#### 1. Abre la app
+
+Asegúrate de haber abierto Contadores al menos una vez desde que la instalaste.
+
+#### 2. Asegúrate de que Contadores no esté bloqueada
+
+En el iPhone y el iPad, puedes bloquear una app en particular para que solicite Face ID al abrirla. Los widgets no están disponibles para una app bloqueada. Para desbloquear Contadores:
+
+- Mantén presionado el ícono de Contadores en la pantalla de inicio.
+- Si el menú muestra **No solicitar Face ID**, tócalo y confirma.
+
+Esto solo desbloquea Contadores. Face ID sigue funcionando en tu dispositivo y en cualquier otra app que hayas bloqueado. En un dispositivo con Touch ID, la opción es **No solicitar Touch ID**. Si también ocultaste Contadores, la encontrarás en la carpeta **Ocultas**, al final de la biblioteca de apps.
+
+#### 3. Reinicia el dispositivo
 
 Reiniciar el dispositivo suele resolver problemas temporales con los widgets.
 
-### 2. Actualiza el software
+### Si un widget no se actualiza
+
+#### 1. Reinicia el dispositivo
+
+Reiniciar el dispositivo suele resolver problemas temporales con los widgets.
+
+#### 2. Actualiza el software
 
 Instala la versión más reciente de Contadores y actualiza iOS, iPadOS o macOS a la versión más reciente disponible para tu dispositivo.
 

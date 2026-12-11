@@ -2,7 +2,7 @@
 layout: resource-page
 locale: hu
 canonical_key: support
-source_version: '2026-11-15'
+source_version: '2026-12-11'
 permalink: "/hu/support/"
 title: Súgóközpont
 meta_title: Visszaszámláló | Súgóközpont
@@ -87,15 +87,34 @@ Telepítse a Visszaszámláló legújabb verzióját, és frissítse az iOS-t é
 - [Az iPhone háttérképének módosítása]({% include apple-support-url.html key="iphone_wallpaper" %})
 - [Widgetek hozzáadása és testreszabása Macen]({% include apple-support-url.html key="mac_widgets" %})
 
-Ha a Visszaszámláló nem jelenik meg a widgetgalériában, indítsa újra az eszközt, és legalább egyszer nyissa meg az appot.
+### Ha hiányoznak a Visszaszámláló widgetjei
 
-Ha egy widget nem frissül, próbálja ki az alábbiakat:
+Ha a Visszaszámláló nem jelenik meg a widgetgalériában, vagy eltűntek a Visszaszámláló widgetjei, próbálja ki az alábbiakat:
 
-### 1. Indítsa újra az eszközt
+#### 1. Nyissa meg az appot
+
+Győződjön meg arról, hogy a telepítés óta legalább egyszer megnyitotta a Visszaszámlálót.
+
+#### 2. Ellenőrizze, hogy a Visszaszámláló nincs-e zárolva
+
+iPhone-on és iPaden egy-egy appot külön is zárolhat, hogy csak Face ID-val nyíljon meg. Zárolt apphoz nem érhetők el widgetek. A Visszaszámláló zárolásának feloldása:
+
+- Tartsa megérintve a Visszaszámláló ikonját a Főképernyőn.
+- Ha a menüben a **Ne legyen szükséges Face ID** lehetőség látható, koppintson rá, és erősítse meg.
+
+Ez csak a Visszaszámláló zárolását oldja fel. A Face ID továbbra is működik az eszközén és a többi zárolt appjában. Touch ID-s eszközön a lehetőség neve **Ne legyen szükséges Touch ID**. Ha a Visszaszámlálót el is rejtette, az Appkönyvtár alján, a **Rejtett** mappában találja.
+
+#### 3. Indítsa újra az eszközt
 
 Az újraindítás általában megoldja az átmeneti widgetproblémákat.
 
-### 2. Frissítse a szoftvert
+### Ha egy widget nem frissül
+
+#### 1. Indítsa újra az eszközt
+
+Az újraindítás általában megoldja az átmeneti widgetproblémákat.
+
+#### 2. Frissítse a szoftvert
 
 Telepítse a Visszaszámláló legújabb verzióját, és frissítse az iOS-t, iPadOS-t vagy macOS-t a legújabb elérhető verzióra.
 
