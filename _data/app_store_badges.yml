@@ -1,0 +1,76 @@
+# Official Apple artwork, stored locally and unmodified.
+# Primary source: https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/{locale}?size=250x83
+# Hindi source: Apple's current Download Artwork (All Versions) archive linked from its App Store marketing guidelines.
+# Widths use each SVG's aspect ratio at 40px display height; CSS preserves that aspect ratio.
+en: { file: en-us.svg, width: 120 }
+ar: { file: ar-ar.svg, width: 120 }
+ca: { file: ca-es.svg, width: 126 }
+da: { file: da-dk.svg, width: 120 }
+de: { file: de-de.svg, width: 120 }
+es: { file: es-es.svg, width: 120 }
+es-MX: { file: es-es.svg, width: 120 }
+fi: { file: fi-fi.svg, width: 143 }
+fr: { file: fr-fr.svg, width: 127 }
+fr-CA: { file: fr-ca.svg, width: 127 }
+hi: { file: hi-in.svg, width: 107 }
+it: { file: it-it.svg, width: 120 }
+ja: { file: ja-jp.svg, width: 109 }
+ko: { file: ko-kr.svg, width: 130 }
+nb: { file: no-no.svg, width: 120 }
+nl: { file: nl-nl.svg, width: 120 }
+pl: { file: pl-pl.svg, width: 120 }
+pt: { file: pt-pt.svg, width: 120 }
+pt-BR: { file: pt-br.svg, width: 120 }
+ru: { file: ru-ru.svg, width: 120 }
+sk: { file: sk-sk.svg, width: 120 }
+sv: { file: sv-se.svg, width: 120 }
+tr: { file: tr-tr.svg, width: 151 }
+zh-Hans: { file: zh-cn.svg, width: 109 }
+zh-Hant: { file: zh-tw.svg, width: 109 }
+zh-HK: { file: zh-hk.svg, width: 109 }
+
+cs:
+  file: cs-cz.svg
+  width: 120
+fil:
+  file: tl-ph.svg
+  width: 120
+el:
+  file: el-gr.svg
+  width: 120
+he:
+  file: he-il.svg
+  width: 116
+hu:
+  file: hu-hu.svg
+  width: 151
+id:
+  file: id-id.svg
+  width: 120
+ms:
+  file: ms-my.svg
+  width: 120
+ro:
+  file: ro-ro.svg
+  width: 120
+th:
+  file: th-th.svg
+  width: 120
+vi:
+  file: vi-vn.svg
+  width: 120
+uk:
+  file: uk-ua.svg
+  width: 120
+
+en-CA:
+  file: en-us.svg
+  width: 120
+
+en-GB:
+  file: en-us.svg
+  width: 120
+
+en-AU:
+  file: en-us.svg
+  width: 120

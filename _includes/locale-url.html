@@ -1,0 +1,9 @@
+{%- assign route_prefix = "" -%}
+{%- if include.locale.folder and include.locale.folder != "" -%}
+	{%- assign route_prefix = "/" | append: include.locale.folder -%}
+{%- endif -%}
+{%- if include.key == "home" or include.key == nil or include.key == "" -%}
+	{{- route_prefix | append: "/" -}}
+{%- else -%}
+	{{- route_prefix | append: "/" | append: include.key | append: "/" -}}
+{%- endif -%}

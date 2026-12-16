@@ -1,0 +1,154 @@
+{
+  "en": {
+    "days_title": "Days Until Calculator: Count Days Between Dates",
+    "anniversary_title": "Anniversary Calculator: How Many Days Together?",
+    "anniversary_description": "How many days have you been together? See your next anniversary and the dates of your 100-day, 1,000-day and yearly milestones."
+  },
+  "en-CA": {
+    "days_title": "Days Until Calculator: Count Days Between Dates",
+    "anniversary_title": "Anniversary Calculator: How Many Days Together?",
+    "anniversary_description": "How many days have you been together? See your next anniversary and the dates of your 100-day, 1,000-day and yearly milestones."
+  },
+  "en-GB": {
+    "days_title": "Days Until Calculator: Count Days Between Dates",
+    "anniversary_title": "Anniversary Calculator: How Many Days Together?",
+    "anniversary_description": "How many days have you been together? See your next anniversary and the dates of your 100-day, 1,000-day and yearly milestones."
+  },
+  "en-AU": {
+    "days_title": "Days Until Calculator: Count Days Between Dates",
+    "anniversary_title": "Anniversary Calculator: How Many Days Together?",
+    "anniversary_description": "How many days have you been together? See your next anniversary and the dates of your 100-day, 1,000-day and yearly milestones."
+  },
+  "ar": {
+    "days_title": "حاسبة الأيام: كم يومًا بقي وكم يومًا بين تاريخين",
+    "anniversary_title": "حساب ذكرى الزواج: كم مضى على زواجنا؟",
+    "anniversary_description": "احسب كم مضى على زواجكما أو علاقتكما بالأيام، وموعد ذكرى الزواج القادمة، وتواريخ 100 يوم و1000 يوم وكل سنة."
+  },
+  "ca": {
+    "days_title": "Calculadora de dies: quants dies falten?"
+  },
+  "cs": {
+    "days_title": "Kalkulačka dní: kolik dní zbývá do data?"
+  },
+  "da": {
+    "days_title": "Dageberegner: dage til og mellem datoer"
+  },
+  "de": {
+    "days_title": "Tagerechner: Wie viele Tage bis zum Datum?"
+  },
+  "el": {
+    "days_title": "Υπολογισμός ημερών: πόσες μέρες μένουν;"
+  },
+  "es": {
+    "days_title": "Calculadora de días: ¿cuántos días faltan?"
+  },
+  "es-MX": {
+    "days_title": "Calculadora de días: ¿cuántos días faltan?"
+  },
+  "fi": {
+    "days_title": "Päivälaskuri: laske päivät ja päivämäärät"
+  },
+  "fil": {
+    "days_title": "Calculator ng araw: ilang araw pa?"
+  },
+  "fr": {
+    "days_title": "Calculateur de jours : combien de jours restent ?"
+  },
+  "fr-CA": {
+    "days_title": "Calculateur de jours : combien de jours restent?"
+  },
+  "he": {
+    "days_title": "מחשבון ימים: כמה ימים נשארו עד תאריך?"
+  },
+  "hi": {
+    "days_title": "कितने दिन बाकी हैं? दिन कैलकुलेटर"
+  },
+  "hu": {
+    "days_title": "Napkalkulátor: hány nap van hátra?"
+  },
+  "id": {
+    "days_title": "Kalkulator Hari & Tanggal: Berapa Hari Lagi?",
+    "anniversary_title": "Kalkulator Anniversary: Sudah Berapa Hari Jadian?",
+    "anniversary_description": "Hitung sudah berapa hari kalian jadian, kapan anniversary berikutnya, dan tanggal 100 hari, 1.000 hari, serta tiap tahun. Bisa untuk anniversary pernikahan."
+  },
+  "it": {
+    "days_title": "Calcolatore giorni: quanti giorni mancano?",
+    "anniversary_title": "Calcolo Anniversario: Da Quanti Giorni State Insieme?",
+    "anniversary_description": "Calcola da quanti giorni state insieme, il vostro prossimo anniversario e le date di 100 giorni, 1000 giorni e di ogni anno, anche per il matrimonio."
+  },
+  "ja": {
+    "days_title": "日数計算：あと何日？何日後は何日？",
+    "anniversary_title": "記念日計算：付き合って何日・100日記念がすぐわかる",
+    "anniversary_description": "記念日計算ツール。付き合って何日か、次の記念日、100日・1000日記念や1周年の日付をすぐに計算できます。カップルにも結婚記念日にも。"
+  },
+  "ko": {
+    "days_title": "D-day 계산기: 날짜 계산과 남은 일수",
+    "anniversary_title": "기념일 계산기: 사귄 지 며칠, 100일·1주년 날짜",
+    "anniversary_description": "기념일 계산기로 사귄 지 며칠째인지, 다음 기념일과 100일·1000일·1주년 날짜를 바로 계산하세요. 연애 기념일과 결혼기념일 모두 가능해요."
+  },
+  "ms": {
+    "days_title": "Kalkulator Hari: Kira Hari dari Tarikh",
+    "anniversary_title": "Kalkulator Anniversary: Kira Hari Bersama",
+    "anniversary_description": "Kira berapa hari anda telah bersama, tarikh anniversary seterusnya, dan tarikh 100 hari, 1,000 hari serta setiap tahun. Sesuai untuk ulang tahun perkahwinan."
+  },
+  "nb": {
+    "days_title": "Dagekalkulator: dager til og mellom datoer"
+  },
+  "nl": {
+    "days_title": "Dagencalculator: hoeveel dagen nog?",
+    "anniversary_title": "Jubileum Calculator: Hoeveel Dagen Samen?",
+    "anniversary_description": "Bereken hoeveel dagen jullie samen zijn, wanneer jullie volgende jubileum is en de datums van 100 dagen, 1000 dagen en elk jaar samen."
+  },
+  "pl": {
+    "days_title": "Kalkulator dni: ile dni do daty?"
+  },
+  "pt": {
+    "days_title": "Calculadora de dias: quantos dias faltam?"
+  },
+  "pt-BR": {
+    "days_title": "Calculadora de dias: quantos dias faltam?"
+  },
+  "ro": {
+    "days_title": "Calculator zile: câte zile mai sunt?"
+  },
+  "ru": {
+    "days_title": "Калькулятор дней: сколько дней до даты?"
+  },
+  "sk": {
+    "days_title": "Kalkulačka dní: koľko dní zostáva?"
+  },
+  "sv": {
+    "days_title": "Dagräknare: dagar kvar och mellan datum"
+  },
+  "th": {
+    "days_title": "คำนวณวัน: อีกกี่วัน นับจำนวนวันระหว่างวันที่"
+  },
+  "tr": {
+    "days_title": "Kaç Gün Kaldı? Gün Hesaplama",
+    "anniversary_title": "Yıl Dönümü Hesaplama: Kaç Gün Oldu?",
+    "anniversary_description": "Birlikte kaç gün olduğunu, bir sonraki yıl dönümünüzü ve 100 gün, 1000 gün ve yıllık tarihlerinizi öğrenin. Evlilik yıl dönümü için de kullanılır."
+  },
+  "uk": {
+    "days_title": "Калькулятор днів: скільки днів до дати?"
+  },
+  "vi": {
+    "days_title": "Tính số ngày: còn bao nhiêu ngày?",
+    "anniversary_title": "Tính Ngày Yêu Nhau: Đếm Ngày Kỷ Niệm",
+    "anniversary_description": "Tính số ngày yêu nhau, ngày kỷ niệm tiếp theo và ngày của mốc 100 ngày, 1.000 ngày và từng năm. Dùng được cả cho kỷ niệm ngày cưới."
+  },
+  "zh-Hans": {
+    "days_title": "天数计算器：还有几天？日期加减计算",
+    "anniversary_title": "纪念日计算：在一起多少天、周年日期",
+    "anniversary_description": "纪念日计算器：算出你们在一起多少天、下一个周年纪念日，以及100天、1000天和每年纪念日的日期。也适用于结婚纪念日。"
+  },
+  "zh-Hant": {
+    "days_title": "天數計算器：還有幾天？日期加減計算",
+    "anniversary_title": "紀念日計算：交往天數與週年日期",
+    "anniversary_description": "紀念日計算機：算出你們交往幾天、下一個週年紀念日，以及100天、1000天和每年紀念日的日期。也適用於結婚紀念日。"
+  },
+  "zh-HK": {
+    "days_title": "天數計算器：還有幾天？日期加減計算",
+    "anniversary_title": "紀念日計算：交往天數與週年日期",
+    "anniversary_description": "紀念日計算器：算出你們交往幾天、下一個週年紀念日，以及100天、1000天和每年紀念日的日期。也適用於結婚紀念日。"
+  }
+}

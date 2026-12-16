@@ -1,0 +1,189 @@
+---
+layout: default
+---
+
+{% assign current_locale = page.locale | default: "en" %}
+{% assign locale = site.data.locales | where: "code", current_locale | first %}
+{% assign t = site.data.strings[current_locale] | default: site.data.strings.en %}
+{% assign app_name = locale.app_name | default: site.app_name %}
+{% assign locale_prefix = "" %}
+{% if locale.folder and locale.folder != "" %}
+	{% assign locale_prefix = "/" | append: locale.folder %}
+{% endif %}
+
+<section class="hero">
+	<div class="site-container hero__grid">
+		<div class="hero__content">
+			{%- comment -%}Seasonal link to the Christmas countdown guide, Nov 20 to Dec 25. The site rebuilds daily, so it appears and disappears on its own.{%- endcomment -%}
+			{%- assign season_day = site.time | date: '%m%d' | plus: 0 -%}
+			{%- if season_day >= 1120 and season_day <= 1225 -%}
+				{%- assign season_topics = site.data.guide_topics[current_locale] | default: site.data.guide_topics.en -%}
+				<a class="hero__season" href="{{ locale_prefix | append: '/christmas-countdown-app/' | relative_url }}"><span aria-hidden="true">🎄</span> {{ season_topics['christmas-countdown-app'] }} <span aria-hidden="true">→</span></a>
+			{%- endif %}
+			<div class="hero__eyebrow">
+				<img src="{{ '/assets/icons/appicon-64.png' | relative_url }}" srcset="{{ '/assets/icons/appicon-64.png' | relative_url }} 64w, {{ '/assets/icons/appicon-128.png' | relative_url }} 128w" sizes="28px" width="28" height="28" alt="">
+				<span>{{ t.hero_eyebrow }}</span>
+			</div>
+			<h1>{{ app_name | escape }}</h1>
+			<p class="hero__lead">
+				{{ t.hero_lead }}
+			</p>
+			<div class="hero__actions">
+				{% include app-store-badge.html locale=current_locale %}
+			</div>
+			<dl class="hero__facts" aria-label="{{ t.app_highlights_label | replace: 'APP_NAME', app_name | escape }}">
+				<div>
+					<dt>{{ t.free }}</dt>
+					<dd>{{ t.download_label }}</dd>
+				</div>
+				<div>
+					<dt>{{ site.app_language_count }}</dt>
+					<dd>{{ t.languages_label }}</dd>
+				</div>
+				<div>
+					<dt>{{ t.widgets }}</dt>
+					<dd>{{ t.home_lock_screen }}</dd>
+				</div>
+			</dl>
+		</div>
+
+		<div class="hero__visual" aria-label="{{ t.home_widgets_preview_label | replace: 'APP_NAME', app_name | escape }}">
+			{% include screenshot.html scene="colors" locale=current_locale class="hero__phone hero__phone--secondary" decorative=true size_role="secondary" %}
+			{% include screenshot.html scene="home-screen-custom-widgets" locale=current_locale class="hero__phone hero__phone--primary" loading="eager" size_role="primary" %}
+			{% include screenshot.html scene="lock-screen-widgets" locale=current_locale class="hero__phone hero__phone--tertiary" decorative=true size_role="secondary" %}
+		</div>
+	</div>
+</section>
+
+<section class="intro-band" aria-label="{{ t.countdown_examples_label | escape }}">
+	<div class="site-container intro-band__inner">
+		{% for example in t.examples %}
+			<p>{{ example }}</p>
+		{% endfor %}
+	</div>
+</section>
+
+<section id="widgets" class="section section--split">
+	<div class="site-container split-grid">
+		<div class="section-copy">
+			<p class="section-kicker">{{ t.widgets_kicker }}</p>
+			<h2>{{ t.widgets_heading }}</h2>
+			<p>
+				{{ t.widgets_body }}
+			</p>
+			<ul class="check-list">
+				{% for bullet in t.widget_bullets %}
+					<li>{{ bullet }}</li>
+				{% endfor %}
+			</ul>
+		</div>
+		<div class="screenshot-pair">
+			{% include screenshot.html scene="lock-screen-widgets" locale=current_locale size_role="pair" %}
+			{% include screenshot.html scene="home-screen-widgets" locale=current_locale size_role="pair" %}
+		</div>
+	</div>
+</section>
+
+<section id="features" class="section">
+	<div class="site-container">
+		<div class="section-heading">
+			<p class="section-kicker">{{ t.features_kicker }}</p>
+			<h2>{{ t.features_heading }}</h2>
+			<p>
+				{{ t.features_body }}
+			</p>
+		</div>
+		<div class="feature-grid">
+			{% for feature_title in t.feature_titles %}
+				{% assign feature_description = t.feature_descriptions[forloop.index0] %}
+					<article class="feature-card">
+						<span class="feature-card__index">{{ forloop.index }}</span>
+						<h3>{{ feature_title }}</h3>
+						<p>{{ feature_description }}</p>
+					</article>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+
+<section class="section section--showcase">
+	<div class="site-container showcase-grid">
+		<div class="showcase-media">
+			{% include screenshot.html scene="editing" locale=current_locale size_role="showcase" %}
+			{% include screenshot.html scene="settings" locale=current_locale size_role="showcase" %}
+			{% include screenshot.html scene="widget-editor" locale=current_locale size_role="showcase" %}
+		</div>
+		<div class="section-copy">
+			<p class="section-kicker">{{ t.personal_kicker }}</p>
+			<h2>{{ t.personal_heading }}</h2>
+			<p>
+				{{ t.personal_body }}
+			</p>
+			<div class="mini-feature-list">
+				{% for mini_title in t.mini_titles %}
+					<div>
+						<strong>{{ mini_title }}</strong>
+						<span>{{ t.mini_bodies[forloop.index0] }}</span>
+					</div>
+				{% endfor %}
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section section--pricing">
+	<div class="site-container pricing-grid">
+		<div>
+			<p class="section-kicker">{{ t.pricing_kicker }}</p>
+			<h2>{{ t.pricing_heading }}</h2>
+			<p>
+				{{ t.pricing_body }}
+			</p>
+		</div>
+		{% include screenshot.html scene="normal-display" locale=current_locale size_role="pricing" %}
+	</div>
+</section>
+
+<section id="countdown-ideas" class="section section--ideas">
+	<div class="site-container">
+		<div class="section-heading">
+			<p class="section-kicker">{{ t.ideas_kicker }}</p>
+			<h2>{{ t.ideas_heading }}</h2>
+			<p>
+				{{ t.ideas_body }}
+			</p>
+		</div>
+		<div class="guide-link-grid">
+			{% assign idea_pages = site.guide_pages | sort: "nav_order" %}
+			{% for idea in idea_pages limit: 8 %}
+				{% assign guide_topics = site.data.guide_topics[current_locale] | default: site.data.guide_topics.en %}
+				{% assign guide_topic = guide_topics[idea.slug] | default: idea.short_title | default: idea.title %}
+				{% assign guide_topic_lower = guide_topic | downcase %}
+				{% if locale_prefix == "" %}
+					{% assign guide_url = idea.url %}
+				{% else %}
+					{% assign guide_url = locale_prefix | append: idea.url %}
+				{% endif %}
+				<a class="guide-link-card" href="{{ guide_url | relative_url }}">
+					<span>{{ t.guide_default_kicker }}</span>
+					<strong>{{ guide_topic }}</strong>
+					<p>{{ t.guide_description | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+				</a>
+			{% endfor %}
+		</div>
+		<div class="section-action">
+			<a class="button button--secondary" href="{{ locale_prefix | append: '/countdown-ideas/' | relative_url }}" target="_self">{{ t.browse_all_ideas }}</a>
+		</div>
+	</div>
+</section>
+
+<section id="download" class="final-cta">
+	<div class="site-container final-cta__inner">
+		<div>
+			<p class="section-kicker">{{ t.start_counting }}</p>
+			<h2>{{ t.home_cta_heading }}</h2>
+			<p>{{ t.app_description }}</p>
+		</div>
+		{% include app-store-badge.html locale=current_locale %}
+	</div>
+</section>

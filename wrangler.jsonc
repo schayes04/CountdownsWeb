@@ -1,0 +1,39 @@
+// Cloudflare Workers config for countdowns-app.com, set up like recurrence-app.com and
+// progresstracker-app.com. Workers Builds runs `bash scripts/cloudflare-build.sh`, which
+// builds the Jekyll site into _site/, then `npx wrangler deploy` for main. See README › Hosting.
+// _headers sets response headers and cache lifetimes.
+{
+  "name": "countdowns-web",
+  "compatibility_date": "2026-12-10",
+  // Only runs the daily rebuild below. Pages and files are served before it's reached.
+  "main": "cloudflare/worker.js",
+  "assets": {
+    "directory": "./_site",
+    "binding": "ASSETS",
+    // /support redirects to /support/, and /policies serves policies.html.
+    "html_handling": "auto-trailing-slash",
+    // Unknown paths get _site/404.html with a 404 status.
+    "not_found_handling": "404-page"
+  },
+  // Rebuild every day at 06:17 UTC so the days-until calculator's popular dates and the home
+  // page's seasonal link follow the current date.
+  // The worker POSTs to DEPLOY_HOOK_URL, a Workers Builds deploy hook for main. It must be a
+  // runtime secret (Settings › Variables and secrets): the Builds variables aren't visible here.
+  "triggers": {
+    "crons": ["17 6 * * *"]
+  },
+  // Production domains. Cloudflare manages their DNS records and certificates.
+  // A hostname that still has other DNS records fails the deploy.
+  "routes": [
+    { "pattern": "countdowns-app.com", "custom_domain": true },
+    { "pattern": "www.countdowns-app.com", "custom_domain": true }
+  ],
+  // Keeps the worker's logs, so a failed daily rebuild shows up under Observability. Pages and
+  // files don't run the worker, so these are almost all cron runs.
+  "observability": {
+    "enabled": true
+  },
+  // workers.dev URLs, for checking a deploy. _headers marks them noindex.
+  "workers_dev": true,
+  "preview_urls": true
+}

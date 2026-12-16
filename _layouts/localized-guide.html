@@ -1,0 +1,160 @@
+---
+layout: default
+---
+
+{% assign current_locale = page.locale | default: "en" %}
+{% assign locale = site.data.locales | where: "code", current_locale | first %}
+{% assign t = site.data.strings[current_locale] | default: site.data.strings.en %}
+{% assign app_name = locale.app_name | default: site.app_name %}
+{% assign guide_topics = site.data.guide_topics[current_locale] | default: site.data.guide_topics.en %}
+{% assign guide_page = site.guide_pages | where: "slug", page.guide_slug | first %}
+{% assign guide_topic = guide_topics[page.guide_slug] | default: guide_page.short_title | default: guide_page.title %}
+{% assign guide_topic_lower = guide_topic | downcase %}
+{% assign screenshot_scene = site.data.screenshots.guides[page.guide_slug] %}
+{% assign mac_screenshot_scene = site.data.mac_screenshots.guides[page.guide_slug] %}
+{% assign mac_screenshot_path = site.data.mac_screenshots.locales[current_locale][mac_screenshot_scene] %}
+{% assign locale_prefix = "" %}
+{% if locale.folder and locale.folder != "" %}
+	{% assign locale_prefix = "/" | append: locale.folder %}
+{% endif %}
+
+<nav class="breadcrumbs site-container" aria-label="{{ t.breadcrumb_label | escape }}">
+	<a href="{{ locale_prefix | append: '/' | relative_url }}" target="_self">{{ t.home }}</a>
+	<span aria-hidden="true">/</span>
+	<a href="{{ locale_prefix | append: '/countdown-ideas/' | relative_url }}" target="_self">{{ t.breadcrumb_ideas }}</a>
+	<span aria-hidden="true">/</span>
+	<span>{{ guide_topic }}</span>
+</nav>
+
+<section class="guide-hero">
+	<div class="site-container guide-hero__grid{% if mac_screenshot_path %} guide-hero__grid--mac{% endif %}">
+		<div class="guide-hero__copy">
+			<p class="section-kicker">{{ t.guide_default_kicker }}</p>
+			{%- assign guide_seo = site.data.guide_seo[current_locale][page.guide_slug] %}
+			<h1>{% if guide_seo.h1 %}{{ guide_seo.h1 }}{% else %}{{ t.guide_h1 | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}{% endif %}</h1>
+			<p>{{ t.guide_hero | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+			<div class="hero__actions">
+				{% include app-store-badge.html locale=current_locale %}
+			</div>
+		</div>
+		<div class="guide-hero__media">
+			{% if mac_screenshot_path %}
+				{% include mac-screenshot.html scene=mac_screenshot_scene locale=current_locale loading="eager" %}
+			{% else %}
+				{% include screenshot.html scene=screenshot_scene locale=current_locale loading="eager" %}
+			{% endif %}
+		</div>
+	</div>
+</section>
+
+<section class="section section--guide-benefits">
+	<div class="site-container">
+		<div class="section-heading">
+			<p class="section-kicker">{{ t.why_it_helps }}</p>
+			<h2>{{ t.guide_benefits_heading | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</h2>
+		</div>
+		<div class="guide-feature-grid">
+			{% for benefit_title in t.benefit_titles %}
+				<article class="guide-feature-card">
+					<span>{{ forloop.index }}</span>
+					<h3>{{ benefit_title }}</h3>
+					<p>{{ t.benefit_descriptions[forloop.index0] }}</p>
+				</article>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+
+<section class="section guide-detail">
+	<div class="site-container guide-detail__grid">
+		<article class="guide-prose">
+			<h2>{{ t.guide_body_h2_1 }}</h2>
+			<p>{{ t.guide_body_p1 | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+			<p>{{ t.guide_body_p2 | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+			<h2>{{ t.guide_body_h2_2 }}</h2>
+			<p>{{ t.guide_body_p3 | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+		</article>
+		<aside class="guide-aside" aria-label="{{ app_name | escape }}">
+			<div class="guide-aside__panel">
+				<img src="{{ '/assets/icons/appicon-128.png' | relative_url }}" srcset="{{ '/assets/icons/appicon-64.png' | relative_url }} 64w, {{ '/assets/icons/appicon-128.png' | relative_url }} 128w" sizes="54px" width="54" height="54" alt="" loading="lazy" decoding="async">
+				<h2>{{ app_name | escape }}</h2>
+				<p>{{ t.app_description }}</p>
+				<ul>
+					{% for bullet in t.aside_bullets %}
+						<li>{{ bullet }}</li>
+					{% endfor %}
+				</ul>
+			</div>
+		</aside>
+	</div>
+</section>
+
+<section class="section section--split">
+	<div class="site-container guide-steps-grid">
+		<div class="section-copy">
+			<p class="section-kicker">{{ t.how_to_use }}</p>
+			<h2>{{ t.guide_steps_heading | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</h2>
+			<p>{{ t.steps_intro }}</p>
+		</div>
+		<ol class="guide-step-list">
+			{% for step_title in t.step_titles %}
+				<li>
+					<strong>{{ step_title }}</strong>
+					<span>{{ t.step_descriptions[forloop.index0] }}</span>
+				</li>
+			{% endfor %}
+		</ol>
+	</div>
+</section>
+
+<section class="section section--faq">
+	<div class="site-container guide-faq">
+		<div class="section-heading">
+			<p class="section-kicker">{{ t.faq }}</p>
+			<h2>{{ t.guide_faq_heading | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</h2>
+		</div>
+		<div class="guide-faq__list">
+			{% for question in t.faq_questions %}
+				<details>
+					<summary>{{ question }}</summary>
+					<p>{{ t.faq_answers[forloop.index0] }}</p>
+				</details>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+
+{% if guide_page.related_pages %}
+	<section class="section section--related">
+		<div class="site-container">
+			<div class="section-heading">
+				<p class="section-kicker">{{ t.more_ideas }}</p>
+				<h2>{{ t.related_heading }}</h2>
+			</div>
+			<div class="guide-link-grid">
+				{% for related in site.guide_pages %}
+					{% if guide_page.related_pages contains related.slug %}
+						{% assign related_topic = guide_topics[related.slug] | default: related.short_title | default: related.title %}
+						{% assign related_topic_lower = related_topic | downcase %}
+						<a class="guide-link-card" href="{{ locale_prefix | append: related.url | relative_url }}">
+							<span>{{ t.guide_default_kicker }}</span>
+							<strong>{{ related_topic }}</strong>
+							<p>{{ t.guide_description | replace: "TOPIC_LOWER", related_topic_lower | replace: "TOPIC", related_topic }}</p>
+						</a>
+					{% endif %}
+				{% endfor %}
+			</div>
+		</div>
+	</section>
+{% endif %}
+
+<section class="final-cta">
+	<div class="site-container final-cta__inner">
+		<div>
+			<p class="section-kicker">{{ t.start_counting }}</p>
+			<h2>{{ t.guide_cta_heading | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</h2>
+			<p>{{ t.guide_cta_text | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+		</div>
+		{% include app-store-badge.html locale=current_locale %}
+	</div>
+</section>

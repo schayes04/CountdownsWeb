@@ -1,0 +1,102 @@
+---
+# Provider-supported language routes, audited 2026-08-31.
+# Apple Support uses its own language/region codes (e.g. no-no, not nb-no).
+apple_support:
+  articles:
+    iphone_widgets: '118610'
+    iphone_wallpaper: '102638'
+    mac_widgets: guide/mac-help/mchl52be5da5/mac
+    subscriptions: '118428'
+    refunds: '118223'
+  locales:
+    en: en-us
+    en-CA: en-ca
+    en-GB: en-gb
+    en-AU: en-au
+    ar: ar-sa
+    ca: en-us # These standalone articles are not available in Catalan.
+    da: da-dk
+    de: de-de
+    es: es-es
+    es-MX: es-mx
+    fi: fi-fi
+    fr: fr-fr
+    fr-CA: fr-ca
+    hi: en-us # These standalone articles are not currently available in Hindi.
+    it: it-it
+    ja: ja-jp
+    ko: ko-kr
+    nb: no-no
+    nl: nl-nl
+    pl: pl-pl
+    pt: pt-pt
+    pt-BR: pt-br
+    ru: ru-ru
+    sk: sk-sk
+    sv: sv-se
+    tr: tr-tr
+    zh-Hans: zh-cn
+    zh-Hant: zh-tw
+    zh-HK: zh-hk
+    cs: cs-cz
+    fil: en-us
+    el: el-gr
+    he: he-il
+    hu: hu-hu
+    id: id-id
+    ms: ms-my
+    ro: ro-ro
+    th: th-th
+    vi: vi-vn
+    uk: uk-ua
+  guide_locale_overrides:
+    fil: '' # Apple does not offer these articles or the Mac guide in Filipino.
+    en: '' # English user guides use the unprefixed route.
+    ca: ca-es # The Mac user guide is available in Catalan.
+    hi: hi-in # The Mac user guide is available in Hindi.
+
+# Language hints do not choose a country/storefront. Apple can fall back to a
+# language supported by the visitor's storefront and device/account settings.
+app_store:
+  language_hints:
+    en: en-US
+    en-CA: en-CA
+    en-GB: en-GB
+    en-AU: en-AU
+    ar: ar
+    ca: ca
+    da: da-DK
+    de: de-DE
+    es: es-ES
+    es-MX: es-MX
+    fi: fi-FI
+    fr: fr-FR
+    fr-CA: fr-CA
+    hi: hi
+    it: it-IT
+    ja: ja-JP
+    ko: ko
+    nb: nb-NO # The public App Store does not accept no as its language hint.
+    nl: nl-NL
+    pl: pl-PL
+    pt: pt-PT
+    pt-BR: pt-BR
+    ru: ru
+    sk: sk-SK
+    sv: sv-SE
+    tr: tr-TR
+    zh-Hans: zh-Hans-CN
+    zh-Hant: zh-Hant-TW # A bare zh-Hant hint can fall back to Simplified Chinese.
+    zh-HK: zh-Hant-TW # The App Store has no Hong Kong Chinese listing; Hong Kong shows Traditional Chinese.
+
+    cs: cs
+    fil: fil
+    el: el
+    he: he
+    hu: hu
+    id: id
+    ms: ms
+    ro: ro
+    th: th
+    vi: vi
+    uk: uk

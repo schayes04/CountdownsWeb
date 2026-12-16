@@ -1,0 +1,78 @@
+---
+layout: default
+---
+
+{% assign current_locale = page.locale | default: "en" %}
+{% assign locale = site.data.locales | where: "code", current_locale | first %}
+{% assign t = site.data.strings[current_locale] | default: site.data.strings.en %}
+{% assign tool = site.data.tools[current_locale].strings %}
+{% assign guide_topics = site.data.guide_topics[current_locale] | default: site.data.guide_topics.en %}
+{% assign locale_prefix = "" %}
+{% if locale.folder and locale.folder != "" %}
+	{% assign locale_prefix = "/" | append: locale.folder %}
+{% endif %}
+
+<section class="guide-hero guide-hero--index">
+	<div class="site-container guide-hero__grid">
+		<div class="guide-hero__copy">
+			<p class="section-kicker">{{ t.ideas_kicker }}</p>
+			<h1>{{ t.ideas_index_heading }}</h1>
+			<p>{{ t.ideas_index_body }}</p>
+			<div class="hero__actions">
+				{% include app-store-badge.html locale=current_locale %}
+			</div>
+		</div>
+		<div class="guide-hero__media">
+			{% include screenshot.html scene="colors" locale=current_locale loading="eager" %}
+		</div>
+	</div>
+</section>
+
+<section class="section section--ideas">
+	<div class="site-container">
+		<div class="section-heading">
+			<p class="section-kicker">{{ t.browse_all }}</p>
+			<h2>{{ t.choose_type }}</h2>
+			<p>{{ t.guide_focus }}</p>
+		</div>
+		<div class="guide-link-grid guide-link-grid--wide">
+
+				<a class="guide-link-card" href="{{ locale_prefix | append: '/anniversary-calculator/' | relative_url }}">
+					<span>{{ tool.free_tools }}</span>
+					<strong>{{ tool.calculator_title }}</strong>
+					<p>{{ tool.calculator_description }}</p>
+				</a>
+				<a class="guide-link-card" href="{{ locale_prefix | append: '/days-until-calculator/' | relative_url }}">
+					<span>{{ tool.free_tools }}</span>
+					<strong>{{ tool.days_title }}</strong>
+					<p>{{ tool.days_description }}</p>
+				</a>
+			{% assign idea_pages = site.guide_pages | sort: "nav_order" %}
+			{% for idea in idea_pages %}
+				{% assign guide_topic = guide_topics[idea.slug] | default: idea.short_title | default: idea.title %}
+				{% assign guide_topic_lower = guide_topic | downcase %}
+				{% if locale_prefix == "" %}
+					{% assign guide_url = idea.url %}
+				{% else %}
+					{% assign guide_url = locale_prefix | append: idea.url %}
+				{% endif %}
+				<a class="guide-link-card" href="{{ guide_url | relative_url }}">
+					<span>{{ t.guide_default_kicker }}</span>
+					<strong>{{ guide_topic }}</strong>
+					<p>{{ t.guide_description | replace: "TOPIC_LOWER", guide_topic_lower | replace: "TOPIC", guide_topic }}</p>
+				</a>
+			{% endfor %}
+		</div>
+	</div>
+</section>
+
+<section class="final-cta">
+	<div class="site-container final-cta__inner">
+		<div>
+			<p class="section-kicker">{{ t.start_counting }}</p>
+			<h2>{{ t.create_own }}</h2>
+			<p>{{ t.app_description }}</p>
+		</div>
+		{% include app-store-badge.html locale=current_locale %}
+	</div>
+</section>

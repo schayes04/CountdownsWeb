@@ -1,0 +1,43 @@
+{% assign current_locale = page.locale | default: "en" %}
+{% assign locale = site.data.locales | where: "code", current_locale | first %}
+{% assign t = site.data.strings[current_locale] | default: site.data.strings.en %}
+{% assign app_name = locale.app_name | default: site.app_name %}
+{% assign locale_prefix = "" %}
+{% if locale.folder and locale.folder != "" %}
+	{% assign locale_prefix = "/" | append: locale.folder %}
+{% endif %}
+{% assign home_path = locale_prefix | append: "/" %}
+{% assign ideas_path = locale_prefix | append: "/countdown-ideas/" %}
+{% assign canonical_key = page.canonical_key | default: page.slug %}
+{% if canonical_key == nil %}
+	{% if page.url == "/" %}
+		{% assign canonical_key = "home" %}
+	{% elsif page.url == "/countdown-ideas/" %}
+		{% assign canonical_key = "countdown-ideas" %}
+	{% endif %}
+{% endif %}
+<header class="site-header{% if page.layout == "resource-page" %} site-header--resource{% endif %}">
+	<div class="site-header__inner">
+		<a class="site-brand" href="{{ home_path | relative_url }}" target="_self" aria-label="{{ app_name | escape }} {{ t.home | escape }}">
+			<img class="site-brand__icon" src="{{ '/assets/icons/appicon-64.png' | relative_url }}" srcset="{{ '/assets/icons/appicon-64.png' | relative_url }} 64w, {{ '/assets/icons/appicon-128.png' | relative_url }} 128w" sizes="40px" width="40" height="40" alt="">
+			<span>{{ app_name | escape }}</span>
+		</a>
+		{% unless page.layout == "resource-page" and page.localized == false %}
+		<nav class="site-nav" aria-label="{{ t.primary_nav | escape }}">
+			<div class="site-nav__inline">
+				{% include navigation-items.html %}
+			</div>
+			<details class="navigation-menu">
+				<summary aria-label="{{ t.menu | escape }}">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false">
+						<path d="M4 6h16M4 12h16M4 18h16" />
+					</svg>
+				</summary>
+				<div class="navigation-menu__panel">
+					{% include navigation-items.html %}
+				</div>
+			</details>
+		</nav>
+		{% endunless %}
+	</div>
+</header>

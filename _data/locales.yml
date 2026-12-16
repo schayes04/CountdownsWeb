@@ -1,0 +1,318 @@
+---
+# App names match CFBundleDisplayName in the native iOS InfoPlist.xcstrings catalog.
+- code: en
+  folder: ''
+  name: English
+  native_name: English
+  app_name: Countdowns
+  html_lang: en-US
+  dir: ltr
+  hreflang_aliases: [en]
+- code: en-CA
+  folder: en-ca
+  name: English (Canada)
+  native_name: English (Canada)
+  app_name: Countdowns
+  html_lang: en-CA
+  dir: ltr
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: CA
+
+- code: en-GB
+  folder: en-gb
+  name: English (UK)
+  native_name: English (UK)
+  app_name: Countdowns
+  html_lang: en-GB
+  dir: ltr
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: GB
+  # Extra hreflang values that point here. The app's Indian English localization is its
+  # British English text, so Indian searchers get these pages rather than separate /en-in/ copies.
+  hreflang_aliases: [en-IN]
+
+- code: en-AU
+  folder: en-au
+  name: English (Australia)
+  native_name: English (Australia)
+  app_name: Countdowns
+  html_lang: en-AU
+  dir: ltr
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: AU
+- code: ar
+  folder: ar
+  name: Arabic
+  native_name: العربية
+  app_name: العد التنازلي
+  html_lang: ar
+  dir: rtl
+- code: ca
+  folder: ca
+  name: Catalan
+  native_name: Català
+  app_name: Compte enrere
+  html_lang: ca
+  dir: ltr
+- code: cs
+  folder: cs
+  name: Czech
+  native_name: Čeština
+  app_name: Odpočty
+  html_lang: cs
+  dir: ltr
+- code: da
+  folder: da
+  name: Danish
+  native_name: Dansk
+  app_name: Nedtællinger
+  html_lang: da
+  dir: ltr
+- code: de
+  folder: de
+  name: German
+  native_name: Deutsch
+  app_name: Countdowns
+  html_lang: de
+  dir: ltr
+- code: el
+  folder: el
+  name: Greek
+  native_name: Ελληνικά
+  app_name: Μετρητές
+  html_lang: el
+  dir: ltr
+- code: es
+  folder: es
+  name: Spanish
+  native_name: Español
+  app_name: Cuentas atrás
+  html_lang: es
+  # What search engines are told, where it differs from html_lang. Plain "es" goes to es-MX and plain
+  # "pt" to pt-BR, the larger audiences, as on progresstracker-app.com and recurrence-app.com.
+  hreflang: es-ES
+  dir: ltr
+- code: es-MX
+  folder: es-mx
+  name: Spanish (Mexico)
+  native_name: Español (México)
+  app_name: Contadores
+  html_lang: es-MX
+  dir: ltr
+  hreflang_aliases: [es]
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: MX
+- code: fi
+  folder: fi
+  name: Finnish
+  native_name: Suomi
+  app_name: Laskurit
+  html_lang: fi
+  dir: ltr
+- code: fil
+  folder: fil
+  name: Filipino
+  native_name: Filipino
+  app_name: Bilang Paurong
+  html_lang: fil
+  dir: ltr
+- code: fr
+  folder: fr
+  name: French
+  native_name: Français
+  app_name: Décomptes
+  html_lang: fr
+  dir: ltr
+- code: fr-CA
+  folder: fr-ca
+  name: French (Canada)
+  native_name: Français (Canada)
+  app_name: Décomptes
+  html_lang: fr-CA
+  dir: ltr
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: CA
+- code: he
+  folder: he
+  name: Hebrew
+  native_name: עברית
+  app_name: ספירה לאחור
+  html_lang: he
+  dir: rtl
+- code: hi
+  folder: hi
+  name: Hindi
+  native_name: हिन्दी
+  app_name: काउंटडाउन
+  html_lang: hi
+  dir: ltr
+- code: hu
+  folder: hu
+  name: Hungarian
+  native_name: Magyar
+  app_name: Visszaszámláló
+  html_lang: hu
+  dir: ltr
+- code: id
+  folder: id
+  name: Indonesian
+  native_name: Bahasa Indonesia
+  app_name: Hitung Mundur
+  html_lang: id
+  dir: ltr
+- code: it
+  folder: it
+  name: Italian
+  native_name: Italiano
+  app_name: Contatore
+  html_lang: it
+  dir: ltr
+- code: ja
+  folder: ja
+  name: Japanese
+  native_name: 日本語
+  app_name: カウントダウン
+  html_lang: ja
+  dir: ltr
+- code: ko
+  folder: ko
+  name: Korean
+  native_name: 한국어
+  app_name: 카운트다운
+  html_lang: ko
+  dir: ltr
+- code: ms
+  folder: ms
+  name: Malay
+  native_name: Bahasa Melayu
+  app_name: Kiraan Detik
+  html_lang: ms
+  dir: ltr
+- code: nb
+  folder: nb
+  name: Norwegian Bokmål
+  native_name: Norsk bokmål
+  app_name: Nedtellinger
+  html_lang: nb
+  dir: ltr
+- code: nl
+  folder: nl
+  name: Dutch
+  native_name: Nederlands
+  app_name: Aftellingen
+  html_lang: nl
+  dir: ltr
+- code: pl
+  folder: pl
+  name: Polish
+  native_name: Polski
+  app_name: Odliczanie
+  html_lang: pl
+  dir: ltr
+- code: pt
+  folder: pt
+  name: Portuguese
+  native_name: Português
+  app_name: Contagem
+  html_lang: pt
+  hreflang: pt-PT
+  dir: ltr
+- code: pt-BR
+  folder: pt-br
+  name: Brazilian Portuguese
+  native_name: Português do Brasil
+  app_name: Contagens
+  html_lang: pt-BR
+  dir: ltr
+  hreflang_aliases: [pt]
+- code: ro
+  folder: ro
+  name: Romanian
+  native_name: Română
+  app_name: Numărătoare
+  html_lang: ro
+  dir: ltr
+- code: ru
+  folder: ru
+  name: Russian
+  native_name: Русский
+  app_name: Таймеры
+  html_lang: ru
+  dir: ltr
+- code: sk
+  folder: sk
+  name: Slovak
+  native_name: Slovenčina
+  app_name: Odpočty
+  html_lang: sk
+  dir: ltr
+- code: sv
+  folder: sv
+  name: Swedish
+  native_name: Svenska
+  app_name: Nedräkningar
+  html_lang: sv
+  dir: ltr
+- code: th
+  folder: th
+  name: Thai
+  native_name: ไทย
+  app_name: นับถอยหลัง
+  html_lang: th
+  dir: ltr
+- code: tr
+  folder: tr
+  name: Turkish
+  native_name: Türkçe
+  app_name: Geri Sayım
+  html_lang: tr
+  dir: ltr
+- code: uk
+  folder: uk
+  name: Ukrainian
+  native_name: Українська
+  app_name: Відліки
+  html_lang: uk
+  dir: ltr
+- code: vi
+  folder: vi
+  name: Vietnamese
+  native_name: Tiếng Việt
+  app_name: Đếm ngược
+  html_lang: vi
+  dir: ltr
+- code: zh-Hans
+  folder: zh-hans
+  name: Simplified Chinese
+  native_name: 简体中文
+  app_name: 时光仪
+  html_lang: zh-Hans
+  dir: ltr
+- code: zh-Hant
+  folder: zh-hant
+  name: Traditional Chinese
+  native_name: 繁體中文
+  app_name: 倒數日
+  html_lang: zh-Hant
+  dir: ltr
+- code: zh-HK
+  folder: zh-hk
+  name: Chinese (Hong Kong)
+  native_name: 繁體中文（香港）
+  app_name: 倒數日
+  html_lang: zh-HK
+  dir: ltr
+  # Adds the holidays whose date varies by country to the days-until popular dates (Thanksgiving
+  # only for CA), using this country's rule in scripts/regional-holiday-rules.mjs where one exists
+  # and the default rule in _data/holidays.json otherwise.
+  holiday_country: HK

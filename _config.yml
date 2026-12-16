@@ -1,0 +1,113 @@
+#page title
+page_title                                : Countdowns
+url                                       : https://countdowns-app.com
+
+# App Info
+ios_app_id                                : 917514700
+
+appstore_link                             : https://apps.apple.com/app/apple-store/id917514700
+
+presskit_download_link                    : assets/Countdowns_Press_Kit.zip
+
+app_icon                                  : assets/appicon.png
+app_name                                  : Countdowns
+app_language_count                        : 33
+app_price                                 : Free
+app_description                           : Countdowns helps you count down to important moments, or count up from meaningful dates, on iPhone, iPad, Mac, and Apple Watch. Perfect for birthdays, holidays, weddings, anniversaries, vacations, retirement, and more!
+
+enable_smart_app_banner                   : true
+
+
+
+# Information About Yourself
+your_name                                 : Shayes Apps
+your_link                                 : https://shayesapps.com/
+facebook_username                         : shayesapps
+instagram_username                        : shayesapps
+mastodon_link                             : https://indieapps.space/@shayesapps
+
+
+# Feature List                            Edit, add or remove features to be presented.
+features                                  :
+
+  - title                                 : Unlimited Countdowns
+    description                           : Create unlimited countdowns that count down to future dates or count up from past milestones
+    
+  - title                                 : Widgets
+    description                           : See countdowns right on your Home Screen or Lock Screen
+
+  - title                                 : Customizable Units
+    description                           : Show years, months, weeks, days, hours, minutes, seconds, or any mix that fits the event
+
+  - title                                 : Recurring Events
+    description                           : Build simple repeats or advanced recurring schedules for dates that keep coming back
+
+  - title                                 : Event Import
+    description                           : Import dates from Calendar, Contacts, and Reminders
+  
+  - title                                 : iCloud Sync
+    description                           : Sync countdowns and lists across your devices
+
+  - title                                 : Notifications
+    description                           : Choose when to be reminded before each countdown
+
+  - title                                 : Lists
+    description                           : Organize countdowns into custom lists
+
+  - title                                 : Archive
+    description                           : Keep and view past countdowns
+
+  - title                                 : Siri Shortcuts
+    description                           : Use Shortcuts to check countdowns with your voice
+
+  - title                                 : Apple Watch
+    description                           : View countdowns on Apple Watch with complications
+
+  - title                                 : Localized
+    description                           : Available in 33 languages
+
+
+####################################################
+### Jekyll Configuration. No need to touch this. ###
+####################################################
+
+# Set the Sass partials directory, as we're using @imports
+sass:
+  style: :compressed # You might prefer to minify using :compressed
+
+# _headers sets Cloudflare's response headers; Jekyll skips underscore files unless listed here.
+include:
+  - _headers
+
+# Exclude these files from your production _site
+exclude:
+  - LICENSE
+  - README.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - .bundle
+  - .sass-cache
+  - tools
+  - scripts
+  - cloudflare
+  - wrangler.jsonc
+  - .wrangler
+  - node_modules
+  - vendor
+
+collections:
+  guide_pages:
+    output: true
+    permalink: /:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: guide_pages
+    values:
+      layout: guide-page
+      include_software_schema: true
+
+# Markdown rendering
+markdown: kramdown

@@ -1,0 +1,344 @@
+[
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "normal-display",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 224126,
+    "sha256": "dac65486629580e0343617ba8302a2e4537f7607fb0db164120be6da0dd65d4d"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "compact-display",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 265037,
+    "sha256": "30e5044953decbe7e9dc68016b9026c9cf1c399d737927d70a07fbf16213a889"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "colors",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 270078,
+    "sha256": "679e9b86a82deae089c3fdaf463f40599148ee696da3f2ad137801cf37046a72"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "editing",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 239538,
+    "sha256": "a9e0d60cf8e3a12df2eca4f115016954a3fa8fa8d90509e77bbac59d73f82b96"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "settings",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 309471,
+    "sha256": "7a70500afcf9feff11e4dc58ed842e8cb416530d4ef217547945a3ddc3e93e4a"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "home-screen-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 2013425,
+    "sha256": "610eacaf014a0d7521e8ff476efe8ba7b498f08fb35a32c99a9227cc4ba3cb19"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "lock-screen-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4067305,
+    "sha256": "882fc1c38e3007c9dff9b04037228b021f127158d358b6a93d823b85a0dc341b"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "wedding-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4037859,
+    "sha256": "ae324ff51920d5eb28da0d0e3e5191d873a4678a258e5d3748c8cee67d28de78"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "vacation-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4100114,
+    "sha256": "b2f2a9ef3d925710d6cfc86cce02e2cb7adf5de66b66cdf9d500f46c00e197c6"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "anniversary-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 3082095,
+    "sha256": "794b767942d8beb95f2066f580c8ad415f1770aa7c86b3aa6a864ea3c9fa1b0e"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "theme-park-trip-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4408939,
+    "sha256": "4c3bd2d7117a6564edf6710c40a93c1994a38370fe15961568cbefe2168d86f7"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "birthday-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 204059,
+    "sha256": "4aa4dd625d7f199b853a340db1465f8f54da004698db51aea301027f18bdf545"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "holiday-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 3574486,
+    "sha256": "f3fbc4e5a0e22e33d46256225d8329f7d3af62ebab3dcc74d7d59b9f2a94aaf7"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "retirement-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 231059,
+    "sha256": "278b04b813cd5e504d438dedfa1d94085bb74d3ade4b0cdb1c06e371c6508c94"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "pregnancy-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 210726,
+    "sha256": "865e9952c7160b619eea9600a5d50d6734a6c07cf18ad44cd42f1792f0705660"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "event-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 238145,
+    "sha256": "741de8178b58cef0b298b9771f911b705a4b574920a3038416b24532150e608f"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "christmas-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4467756,
+    "sha256": "3dc3ad87956489554cc8174bcffdec9ca38a85530c79c762d7324b0b3679caa8"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "home-screen-custom-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4067404,
+    "sha256": "9e7fc052b726fd68f5687e93feca8c3789e3b4acd0ab64af476339016576928f"
+  },
+  {
+    "locale": "fr-CA",
+    "folder": "fr-ca",
+    "scene": "widget-editor",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 1405452,
+    "sha256": "749ecd15d2e734d5d50d84bd277b180f932f60da605d9fe146896bdb4d89bf8a"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "normal-display",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 213678,
+    "sha256": "b3cd60b39aa612627cfb393047fa94ba5246d4bb240d48a688a377ddad2266dd"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "compact-display",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 237650,
+    "sha256": "41083bfc705767ad5bbfe62291e6c0a3df215f64b9968c56ad066fe086db8f8e"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "colors",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 245112,
+    "sha256": "83ece3c6be7fbc534783d09853311946e7fc86fde2aef565647b6d2111ac44e8"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "editing",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 232654,
+    "sha256": "c4cabb4aaa707a4a26a074e371d45c504c2e4ec475627fb5fc1f6ad77e110be9"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "settings",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 274362,
+    "sha256": "4f036bff4a728c3a5ae96756dd50decea94076c34574be6541c915acb5ed3e02"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "home-screen-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 2009900,
+    "sha256": "d9dea7bdf5436fca18aba304ba1a54aa6973e9fb470865dc59c3c781d973bfbf"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "lock-screen-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4109477,
+    "sha256": "0940d329711afcb95800fc59073783542f8692a2f6903a94691b8f946c221df3"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "wedding-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4030135,
+    "sha256": "117c0b28309516cb00e1dd29387284768bbd5fbccf022839133bc75f1d1abd45"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "vacation-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4095460,
+    "sha256": "550a1798cf98a32585161a689342270ab7735c765a9c0f0f8d23dab9634f2e64"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "anniversary-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 3068868,
+    "sha256": "5a5373337c865781bfdb0354acf16efedcc694d14f8a6614aac001e6d932e493"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "theme-park-trip-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4418457,
+    "sha256": "83455178e0d7e8dce245533e6b82dc95566cb71bca5fb25ced51c54a53ad6236"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "birthday-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 187011,
+    "sha256": "a58d582c2e4f3a91b852b83b17bc8fcd5596d43a20e19eff59aceecd648e45d5"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "holiday-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 3571292,
+    "sha256": "c88561ff8151fdeb5b616ebc50cb7f66c9fea456563331842bc84b2d04bda166"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "retirement-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 209313,
+    "sha256": "745c7557db01cca3d9fa8c106217a1bf400b27f16126e971c84d44e9b23c5022"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "pregnancy-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 195075,
+    "sha256": "cd8d50f624c10e40b4a2f86ba4cb5c09f5a16a8185bc1c0ff7ce2910bca8fab3"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "event-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 229273,
+    "sha256": "d402bcf277b0df1a9d0e5afaa493f6e8659af7116531e64363445d74b82a34e6"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "christmas-countdown-app",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4460555,
+    "sha256": "41c00ffd439fb90bb8516b07c3096489d946e40eee0d4dcfbb4168b14c45ac5e"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "home-screen-custom-widgets",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 4066187,
+    "sha256": "adcb34456fb1725395cfe649bc850fe3529049d0279da88696eeb4f8887281e0"
+  },
+  {
+    "locale": "zh-HK",
+    "folder": "zh-hk",
+    "scene": "widget-editor",
+    "width": 1206,
+    "height": 2622,
+    "bytes": 1391771,
+    "sha256": "48a33b9e4153080bb589dd6e54b90c030dcfb7412065d5699129a7b73cb82665"
+  }
+]

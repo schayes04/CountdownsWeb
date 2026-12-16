@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "christmas", "icon": "🎄",
+    "rule": { "type": "fixed", "month": 12, "day": 25 }
+  },
+  {
+    "slug": "halloween", "icon": "🎃",
+    "rule": { "type": "fixed", "month": 10, "day": 31 }
+  },
+  {
+    "slug": "new-year", "icon": "✨",
+    "rule": { "type": "fixed", "month": 1, "day": 1 }
+  },
+  {
+    "slug": "thanksgiving", "icon": "🍂",
+    "rule": { "type": "weekday", "month": 11, "weekday": 4, "occurrence": 4 }
+  },
+  {
+    "slug": "easter", "icon": "🌷",
+    "rule": { "type": "western-easter" }
+  },
+  {
+    "slug": "valentines-day", "icon": "💌",
+    "rule": { "type": "fixed", "month": 2, "day": 14 }
+  },
+  {
+    "slug": "mothers-day", "icon": "💐",
+    "rule": { "type": "weekday", "month": 5, "weekday": 0, "occurrence": 2 }
+  },
+  {
+    "slug": "fathers-day", "icon": "☀️",
+    "rule": { "type": "weekday", "month": 6, "weekday": 0, "occurrence": 3 }
+  }
+]
