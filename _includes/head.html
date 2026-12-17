@@ -60,8 +60,12 @@
 		<meta name="robots" content="noindex">
 	{% endif %}
 
-	<link rel="icon" type="image/png" href="{{ '/assets/icons/appicon-32.png' | relative_url }}">
-	<link rel="apple-touch-icon" href="{{ '/assets/icons/appicon-180.png' | relative_url }}">
+	{% comment %} Google Search wants a favicon larger than 48px, so list the 128px icon too. Firefox takes the last rel="icon", so 32px goes last. {% endcomment %}
+	<link rel="icon" type="image/png" sizes="128x128" href="{{ '/assets/icons/appicon-128.png' | relative_url }}">
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icons/appicon-32.png' | relative_url }}">
+	<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+	<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+	<meta name="apple-mobile-web-app-title" content="{{ app_name | escape }}">
 	<meta name="theme-color" content="#0a84ff">
 
 	<meta property="og:type" content="{{ page.og_type | default: 'website' }}">

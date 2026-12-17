@@ -1,0 +1,12 @@
+{
+  "name": "Countdowns",
+  "short_name": "Countdowns",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0a84ff",
+  "icons": [
+    { "src": "/assets/icons/appicon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/appicon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

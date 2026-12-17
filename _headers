@@ -27,6 +27,10 @@ https://:name.:subdomain.workers.dev/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /assets/icons/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/favicon.ico
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 # Scripts and styles aren't fingerprinted and must match the HTML that loads them,
 # so they keep the 10-minute lifetime the site had on GitHub Pages.

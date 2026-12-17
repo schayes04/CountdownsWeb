@@ -20385,35 +20385,35 @@
   },
   "icon": {
     "source": "/assets/appicon.png",
-    "source_sha256": "356dcd3a667537cd8e1a3fd6d38322bfc9bf42330099916f562e1d70d865150b",
+    "source_sha256": "10776657892cef0f921aef664d804e750e2372bafc8c575e43649f6918e5afa3",
     "variants": [
       {
         "path": "/assets/icons/appicon-32.png",
         "width": 32,
         "height": 32,
-        "bytes": 1726,
-        "sha256": "cb956ffa349aa991468d6089e5850df10e3ba59cfdccbd9705ca667e89267449"
+        "bytes": 2045,
+        "sha256": "e9134cff55efecff6dcbdc5e58e7222b52df30b3e32dad3e20106308dd34f366"
       },
       {
         "path": "/assets/icons/appicon-64.png",
         "width": 64,
         "height": 64,
-        "bytes": 3219,
-        "sha256": "ffb78aa2d04c5490e7aebe7bad2036ed4ce1e122aed377bde585733e44175aa1"
+        "bytes": 3565,
+        "sha256": "330838c6099eb4ecfeeda0c38bb64d759eb041402ac8ee66ff42a9d5c40e7119"
       },
       {
         "path": "/assets/icons/appicon-128.png",
         "width": 128,
         "height": 128,
-        "bytes": 6859,
-        "sha256": "51e745bbbf59b73ce4194ffeb6aec706292cd266cfc56c0f8c9d7fedafcdcb2b"
+        "bytes": 7029,
+        "sha256": "67f210815dd91785fe752ef7b767088460f89114353dcf7e953b378c79cf9de4"
       },
       {
         "path": "/assets/icons/appicon-180.png",
         "width": 180,
         "height": 180,
-        "bytes": 10059,
-        "sha256": "4303b2b7d34e23ab1cbd6abf3955bf4f05011911ffa45ea9a576476eb281382c"
+        "bytes": 10622,
+        "sha256": "a09832b990721b6ab6232fba7fb5e077521d724ad63ffd0354212f9dd938a181"
       }
     ]
   }

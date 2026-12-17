@@ -383,6 +383,21 @@ localization, branding, badge, and external-link checks; header checks also pass
 The optional social-preview validator reports 68 existing filename/hash mismatches
 in both baseline and optimized builds; social-preview assets were not changed.
 
+## App icons and favicons
+
+`assets/appicon.png` is the rounded icon that the 32, 64, 128 and 180px icons above
+are made from. It comes from Icon Composer's File › Export, which saves Display P3
+colors without a color profile, so browsers show it washed out. Convert an export
+to sRGB before using it, as was done in December 2026. `favicon.ico` (16, 32 and
+48px) is made from the same icon; browsers, feed readers and link previews request
+it at the root even though pages list their icons.
+
+`apple-touch-icon.png` must be a square with no transparency, because iOS rounds
+it and turns transparent corners black. Icon Composer can't export one, so it's the
+App Store's flat 1024px icon (the iTunes lookup API's `artworkUrl512`, requested
+as `1024x1024bb.png`) scaled to 180px. `site.webmanifest` gives Android the app's
+name and icons; `display: browser` keeps it from offering to install the site.
+
 ## October 2026 regional English
 
 English (Canada), English (UK), and English (Australia) are available under
