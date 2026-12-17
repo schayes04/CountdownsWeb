@@ -395,7 +395,9 @@ it at the root even though pages list their icons.
 `apple-touch-icon.png` must be a square with no transparency, because iOS rounds
 it and turns transparent corners black. Icon Composer can't export one, so it's the
 App Store's flat 1024px icon (the iTunes lookup API's `artworkUrl512`, requested
-as `1024x1024bb.png`) scaled to 180px. `site.webmanifest` gives Android the app's
+as `1024x1024bb.png`) scaled to 180px. That copy still has Apple's glass edge along
+the rounded shape, so the outer 36px band was replaced with a gradient fitted to
+the background just inside it. `site.webmanifest` gives Android the app's
 name and icons; `display: browser` keeps it from offering to install the site.
 
 ## October 2026 regional English
